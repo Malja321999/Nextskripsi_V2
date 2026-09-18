@@ -20,7 +20,7 @@ const About = () => {
               Frontend And Backend Developer
             </p>
             <h1 className="font-bold text-2xl">Jamaludin</h1>
-            <p className="text-xs">NIM : 1610131210017</p>
+            <p className="text-xs">NIM : 1910131210017</p>
             <p className="text-xs mb-5">
               Instansi : Universitas Lambung Mangkurat
             </p>

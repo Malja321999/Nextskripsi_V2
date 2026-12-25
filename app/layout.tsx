@@ -36,7 +36,7 @@ export default function RootLayout({
         <link rel="icon" href="/Bilcon.png" />
       </head>
       <body
-        className={`${ubuntu.className} bg-[url('./asset/BgAll.jpg')] text-white h-screen w-screen`}
+        className={`${ubuntu.className} bg-[url('./asset/BgAll.jpg')] text-white min-h-screen w-full overflow-x-hidden`}
       >
         <AppWrapper>
           <UsetateNavbar />

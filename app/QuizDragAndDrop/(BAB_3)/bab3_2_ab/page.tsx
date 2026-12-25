@@ -211,7 +211,7 @@ const Page = () => {
                         {jawabanbenar === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar === "benar" ||
                           jawabanbenar === "salah") && (
-                          <div className="text-xs w-[50rem]">
+                          <div className="text-xs w-full max-w-[50rem]">
                             Penjelasan : Di soal kita dapat mengetehui terdapat
                             37 murid yang mengumpulkan uang untuk korban bencana
                             alam, maka dapat kita simpulkan terjadi operasi
@@ -300,7 +300,7 @@ const Page = () => {
                         {jawabanbenar2 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar2 === "benar" ||
                           jawabanbenar2 === "salah") && (
-                          <div className="text-xs w-[50rem]">
+                          <div className="text-xs w-full max-w-[50rem]">
                             Penjelasan : Dalam soal ini dapat diketahui bahwa p
                             = 24, q = -4, r = 6, s = 3. maka hasil dari (p x q)
                             - (r x s) = (24 x -4) - (-6 x 3) = -96 - (-18) =
@@ -388,7 +388,7 @@ const Page = () => {
                         {jawabanbenar3 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar3 === "benar" ||
                           jawabanbenar3 === "salah") && (
-                          <div className="text-xs w-[50rem]">
+                          <div className="text-xs w-full max-w-[50rem]">
                             Penjelasan : Dalam soal di katakan bahawa ada
                             pembagian daging sebanyak 650 kg kepada 65 orang,
                             sehingga dapat kita simpulkan menjadi 650 : 65 = 10
@@ -474,7 +474,7 @@ const Page = () => {
                         {jawabanbenar4 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar4 === "benar" ||
                           jawabanbenar4 === "salah") && (
-                          <div className="text-xs w-[50rem]">
+                          <div className="text-xs w-full max-w-[50rem]">
                             Penjelasan : Dalam soal ini dapat diketahui bahwa p
                             = 850 : 5 dan q = 100 : 10, maka dapat di simpulkan
                             nilai p = 170 dan nilai q = 10 jadi hasil dari p : q
@@ -564,7 +564,7 @@ const Page = () => {
                         {jawabanbenar5 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar5 === "benar" ||
                           jawabanbenar5 === "salah") && (
-                          <div className="text-xs w-[50rem]">
+                          <div className="text-xs w-full max-w-[50rem]">
                             Penjelasan : Di soal ini diketahui bahwa benar = 4,
                             salah = -1 dan tidak menjawab = 0. Maka dapatkan
                             soal dijawab 18, 3 salah dan sisanya benar, untuk

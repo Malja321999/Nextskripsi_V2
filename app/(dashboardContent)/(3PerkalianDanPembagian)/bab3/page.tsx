@@ -100,10 +100,10 @@ const Page = () => {
   const [fullsecreen, setfullsecreen] = useState(false);
 
   return (
-    <div className="bg-teal-500 h-[39.5rem] w-[89.5rem] mt-[5rem] mx-2 mb-5 p-10 flex flex-col relative rounded-md left-[-90.9rem] text-3xl overflow-y-scroll overflow-x-hidden">
+    <div className="bg-teal-500 h-[calc(100dvh-7rem)] w-full mt-24 md:mx-2 mb-5 p-3 md:p-10 flex flex-col relative rounded-md text-3xl overflow-y-scroll overflow-x-hidden">
       <ButttonpnUP p={"/bab2"} n={"/bab3_kuis"} />
       {/* Judul Bab */}
-      <div className="mx-2 mt-0 left-[-90.9rem]">
+      <div className="mx-2 mt-0">
         <div className="bg-white text-black w-fit p-2 rounded-md mt-3">
           <ul className="flex justify-start gap-2">
             <li className="mt-1">
@@ -118,7 +118,7 @@ const Page = () => {
 
       <div>
         {/* Tujuan Pembelajaran bab 3 */}
-        <div className="mx-20 bg-white text-black w-[74rem] p-2 rounded-md mt-2 flex flex-col relative">
+        <div className="md:mx-8 bg-white text-black w-full p-2 rounded-md mt-2 flex flex-col relative">
           <button onClick={() => SetCollapse(!Collapse)}>
             <ul className="flex justify-between gap-2">
               <li className="flex justify-between gap-2 text-2xl">
@@ -131,7 +131,7 @@ const Page = () => {
 
           <div>
             {Collapse ? (
-              <div className="bg-indigo-300 w-[73rem] p-2 rounded-md text-base text-start">
+              <div className="bg-indigo-300 w-full p-2 rounded-md text-base text-start">
                 <ul className="list-decimal list-inside">
                   <li>
                     Siswa dapat melakukan proses perkalian dua bilangan bulat
@@ -163,7 +163,7 @@ const Page = () => {
               <div>
                 <button
                   onClick={Tfullscreen}
-                  className="text-2xl ml-[12rem] flex justify-center items-center bg-blue-700 text-white hover:bg-blue-600 w-[58.6rem] rounded-md"
+                  className="text-2xl mx-auto flex justify-center items-center bg-blue-700 text-white hover:bg-blue-600 w-full max-w-[58.6rem] rounded-md"
                 >
                   <BiFullscreen />
                   Fulllscreen
@@ -173,7 +173,7 @@ const Page = () => {
                 <iframe
                   width={`${fullsecreen ? "100%" : "10%"}`}
                   height={`${fullsecreen ? "100%" : "5%"}`}
-                  className={`rounded-md border-[10px] border-black w-[52rem] h-[42rem] ml-[16rem]`}
+                  className={`rounded-md border-[10px] border-black w-full max-w-[52rem] aspect-[52/42] h-auto mx-auto`}
                   id="fullscreenItem"
                   loading="lazy"
                   src="https://scratch.mit.edu/projects/1013173153/embed"
@@ -253,7 +253,7 @@ const Page = () => {
                   </h3>
                   <div className="flex flex-col">
                     <iframe
-                      className="h-[65rem] w-100 rounded-md border-4 border-gray-800"
+                      className="h-[65rem] w-full max-h-[75dvh] rounded-md border-4 border-gray-800"
                       loading="lazy"
                       src="/QuizDragAndDrop/bab3_1_ab"
                       allowFullScreen
@@ -301,7 +301,7 @@ const Page = () => {
                   </h3>
                   <div className="flex flex-col">
                     <iframe
-                      className="h-[37rem] w-100 rounded-md border-4 border-gray-800"
+                      className="h-[37rem] w-full max-h-[75dvh] rounded-md border-4 border-gray-800"
                       loading="lazy"
                       src="/QuizDragAndDrop/bab3_2_ab"
                       allowFullScreen
@@ -335,7 +335,7 @@ const Page = () => {
                   </h3>
                   <div className="flex flex-col">
                     <iframe
-                      className="h-[35rem] w-100 rounded-md border-4 border-gray-800"
+                      className="h-[35rem] w-full max-h-[75dvh] rounded-md border-4 border-gray-800"
                       loading="lazy"
                       src="/QuizDragAndDrop/bab3_A"
                       allowFullScreen
@@ -381,7 +381,7 @@ const Page = () => {
                   </h3>
                   <div className="flex flex-col">
                     <iframe
-                      className="h-[35rem] w-100 rounded-md border-4 border-gray-800"
+                      className="h-[35rem] w-full max-h-[75dvh] rounded-md border-4 border-gray-800"
                       loading="lazy"
                       src="/QuizDragAndDrop/bab3_B"
                       allowFullScreen

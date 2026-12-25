@@ -149,7 +149,7 @@ const Questions = () => {
   console.log(points);
 
   return (
-    <div className="flex justify-center items-center h-screen w-screen">
+    <div className="flex justify-center items-center h-screen w-full">
       {currentQuestion < TotalQuestion ? (
         <div>
           {!allQuestionsAnswered() && index === TotalQuestion - 1 ? (

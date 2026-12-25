@@ -123,7 +123,7 @@ const Page = () => {
         </div>
       </div>
       {/* Content Menu */}
-      <div className="text-black mt-[6.5rem] flex justify-center items-start bg-gradient-to-r from-purple-500 to-pink-500 shadow-md w-[88rem] h-[38.5rem] p-5 rounded-md">
+      <div className="text-black mt-[6.5rem] flex justify-center items-start bg-gradient-to-r from-purple-500 to-pink-500 shadow-md w-full min-w-0 h-[calc(100dvh-7.5rem)] overflow-auto p-2 md:p-5 rounded-md">
         {/* Ujian Akhir */}
         <div>
           <div className="flex flex-col justify-center items-center">

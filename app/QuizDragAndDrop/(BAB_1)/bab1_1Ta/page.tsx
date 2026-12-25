@@ -191,7 +191,7 @@ const Page = () => {
                         {jawabanbenar === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar === "benar" ||
                           jawabanbenar === "salah") && (
-                          <div className="text-xs w-[50rem]">
+                          <div className="text-xs w-full max-w-[50rem]">
                             Penjelasan : bilangan diatas bukan bilangan cacah
                             melainkan bilangan bulat karena diantara bilangan
                             diatas ada bilangan negatif sedangkan bilangan cacah
@@ -233,7 +233,7 @@ const Page = () => {
                         {Soal2Benar === "benar" && "Jawaban Anda benar!"}
                         {Soal2Benar === "salah" && "Jawaban Anda salah!"}
                         {(Soal2Benar === "benar" || Soal2Benar === "salah") && (
-                          <div className="text-xs w-[50rem]">
+                          <div className="text-xs w-full max-w-[50rem]">
                             Penjelasan : -1 lebih kecil dibandingkan 10 maka
                             seharusnya jawaban yang benar adalah 1 &lt; 10.
                           </div>
@@ -298,7 +298,7 @@ const Page = () => {
                         {Soal3Benar === "benar" && "Jawaban Anda benar!"}
                         {Soal3Benar === "salah" && "Jawaban Anda salah!"}
                         {(Soal3Benar === "benar" || Soal3Benar === "salah") && (
-                          <div className="text-xs w-[50rem]">
+                          <div className="text-xs w-full max-w-[50rem]">
                             Penjelasan : kita misalkan bahwa huruf diatas
                             menjadi angka sembarang maka: M = 123456 N = 8123
                             maka bisa kita lihat 123456 lebih besar dari 8123
@@ -357,7 +357,7 @@ const Page = () => {
                         {Soal4Benar === "benar" && "Jawaban Anda benar!"}
                         {Soal4Benar === "salah" && "Jawaban Anda salah!"}
                         {(Soal4Benar === "benar" || Soal4Benar === "salah") && (
-                          <div className="text-xs w-[50rem]">
+                          <div className="text-xs w-full max-w-[50rem]">
                             Penjelasan : kita misalkan bahwa huruf diatas
                             menjadi angka sembarang maka: M = 123456 N = 8123
                             maka bisa kita lihat 123456 lebih besar dari 8123

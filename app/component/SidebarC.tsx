@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import Bilcon from "../asset/Bilcon.svg";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   TbCircleNumber1,
   TbCircleNumber2,
@@ -16,6 +16,9 @@ import { BsClipboard2CheckFill } from "react-icons/bs";
 
 const SidebarC = () => {
   const [open1, setOpen1] = useState(true);
+  useEffect(() => {
+    if (window.innerWidth < 768) setOpen1(false);
+  }, []);
   const [submenuOpen1, setSubmenutOpen1] = useState(false);
 
   const [submenuOpen2, setSubmenutOpen2] = useState(false);
@@ -27,10 +30,10 @@ const SidebarC = () => {
   const pathname = usePathname();
 
   return (
-    <div className="flex mt-[5.7rem] h-screen bg-indigo-600 text-white">
+    <div className="flex mt-[5.7rem] h-[calc(100dvh-5.7rem)] shrink-0 bg-indigo-600 text-white">
       <div
-        className={`h-[38rem] p-5 pt-8 overflow-y-auto overflow-x-hidden ${
-          open1 ? "w-74" : "w-[6rem]"
+        className={`h-full p-3 md:p-5 pt-8 overflow-y-auto overflow-x-hidden ${
+          open1 ? "w-72 md:w-80" : "w-[4.5rem] md:w-[6rem]"
         } duration-300 relative`}
       >
         <BsArrowLeftShort
@@ -65,7 +68,7 @@ const SidebarC = () => {
                 <Link href="/bab1_1">
                   <li
                     className={`${
-                      open1 && "w-[275px]"
+                      open1 && "w-full"
                     }  text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white hover:text-teal-200 rounded-md 
                 ${pathname === "/bab1_1" && "bg-teal-600"}
                 ${pathname === "/bab1_2" && "bg-teal-600"}
@@ -146,7 +149,7 @@ const SidebarC = () => {
                 <Link href="/bab2">
                   <li
                     className={`${
-                      open1 && "w-[275px]"
+                      open1 && "w-full"
                     } text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white hover:text-teal-200 rounded-md
                 ${pathname === "/bab2" && "bg-teal-600"}
                 ${pathname === "/bab2_kuis" && "bg-teal-600"}
@@ -228,7 +231,7 @@ const SidebarC = () => {
                 <Link href="/bab3">
                   <li
                     className={`${
-                      open1 && "w-[275px]"
+                      open1 && "w-full"
                     }  text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white hover:text-teal-200 rounded-md
                 ${pathname === "/bab3" && "bg-teal-600"}
                 ${pathname === "/bab3_kuis" && "bg-teal-600"}
@@ -309,7 +312,7 @@ const SidebarC = () => {
                 <Link href="/ujian_akhir">
                   <li
                     className={`${
-                      open1 && "w-[275px]"
+                      open1 && "w-full"
                     }  text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white hover:text-teal-200 rounded-md
                 ${pathname === "/ujian_akhir" && "bg-teal-600"}
                 `}

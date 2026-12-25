@@ -117,10 +117,10 @@ function NavBar() {
           <div>
             <div
               className={`flex-1 justify-self-center pb-3 md:block md:pb-0 md:mt-0 ${
-                navbar ? "p-12 md:p-0 block" : "hidden"
+                navbar ? "p-4 md:p-0 block" : "hidden"
               }`}
             >
-              <ul className="h-screen md:h-auto md:flex md:flex-row flex flex-col items-center">
+              <ul className="max-h-[calc(100dvh-6rem)] overflow-y-auto md:max-h-none md:overflow-visible gap-3 md:gap-0 md:flex md:flex-row flex flex-col items-center">
                 <li className="text-xl">
                   {session?.user?.role === "admin" ? (
                     <Link href="/halaman_guru/data_siswa">
@@ -132,7 +132,7 @@ function NavBar() {
                           pathname === "/halaman_guru/data_ujian_akhir"
                             ? "text-teal-300"
                             : "text-white"
-                        } pb-1 text-xl py-2 px-6 text-center  hover:bg-teal-500 border-teal-500 md:hover:text-teal-200 md:hover:bg-transparent rounded-md`}
+                        } pb-1 text-xl py-2 px-6 md:px-2 lg:px-6 text-center  hover:bg-teal-500 border-teal-500 md:hover:text-teal-200 md:hover:bg-transparent rounded-md`}
                       >
                         Halaman Guru
                       </span>
@@ -148,7 +148,7 @@ function NavBar() {
                         pathname === "/peta"
                           ? "text-teal-300"
                           : "text-white"
-                      } pb-1 text-xl py-2 px-6 text-center  hover:bg-teal-500 border-teal-500 md:hover:text-teal-200 md:hover:bg-transparent rounded-md`}
+                      } pb-1 text-xl py-2 px-6 md:px-2 lg:px-6 text-center  hover:bg-teal-500 border-teal-500 md:hover:text-teal-200 md:hover:bg-transparent rounded-md`}
                     >
                       Kurikulum
                     </span>
@@ -159,7 +159,7 @@ function NavBar() {
                     <span
                       className={`${
                         pathname === "/bab1_1" ? "text-teal-300" : "text-white"
-                      } pb-1 text-xl py-2 px-6 text-center  hover:bg-teal-500 border-teal-500 md:hover:text-teal-200 md:hover:bg-transparent rounded-md`}
+                      } pb-1 text-xl py-2 px-6 md:px-2 lg:px-6 text-center  hover:bg-teal-500 border-teal-500 md:hover:text-teal-200 md:hover:bg-transparent rounded-md`}
                     >
                       Materi
                     </span>
@@ -176,7 +176,7 @@ function NavBar() {
                           "/profile/changeusernamepassword/GantiSandi"
                           ? "text-teal-300"
                           : "text-white"
-                      } pb-1 text-xl py-2 md:px-6 text-center   hover:bg-teal-500  border-teal-500  md:hover:text-teal-200 md:hover:bg-transparent rounded-md`}
+                      } pb-1 text-xl py-2 md:px-6 md:px-2 lg:px-6 text-center   hover:bg-teal-500  border-teal-500  md:hover:text-teal-200 md:hover:bg-transparent rounded-md`}
                     >
                       Profil
                     </span>
@@ -187,7 +187,7 @@ function NavBar() {
                     <span
                       className={`${
                         pathname === "/about" ? "text-teal-300" : "text-white"
-                      } pb-1 text-xl py-2 md:px-6 text-center   hover:bg-teal-500  border-teal-500  md:hover:text-teal-200 md:hover:bg-transparent rounded-md`}
+                      } pb-1 text-xl py-2 md:px-6 md:px-2 lg:px-6 text-center   hover:bg-teal-500  border-teal-500  md:hover:text-teal-200 md:hover:bg-transparent rounded-md`}
                     >
                       Tentang
                     </span>
@@ -207,7 +207,7 @@ function NavBar() {
                           ))}
                         </h4>
                         <button onClick={() => signOut()}>
-                          <span className="pb-1 py-2 md:px-6 text-center font-bold hover:bg-indigo-500 border-teal-500 text-rose-400 hover:text-rose-300 md:hover:bg-transparent rounded-md">
+                          <span className="pb-1 py-2 md:px-6 md:px-2 lg:px-6 text-center font-bold hover:bg-indigo-500 border-teal-500 text-rose-400 hover:text-rose-300 md:hover:bg-transparent rounded-md">
                             Logout
                           </span>
                         </button>
@@ -219,7 +219,7 @@ function NavBar() {
                     </button>
                   )}
                 </li>
-                <li className="w-28 text-xl text-white py-2 px-6 text-center border-teal-500  rounded-md">
+                <li className="w-28 text-xl text-white py-2 px-6 md:px-2 lg:px-6 text-center border-teal-500  rounded-md">
                   {/* <div
                     className="relative justify-end w-16 h-8 flex items-center dark:bg-gray-900 bg-teal-500 cursor-pointer rounded-full p-1"
                     onClick={() => setDarkMode(!darkMode)}

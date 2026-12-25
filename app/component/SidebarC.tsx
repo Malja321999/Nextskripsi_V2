@@ -1,338 +1,87 @@
 "use client";
+
 import Image from "next/image";
 import Bilcon from "../asset/Bilcon.svg";
 import { useState } from "react";
-import {
-  TbCircleNumber1,
-  TbCircleNumber2,
-  TbCircleNumber3,
-  TbCircleNumber4,
-} from "react-icons/tb";
-import { FaA, FaB, FaC, FaD, FaM, FaQ } from "react-icons/fa6";
-import { BsArrowLeftShort, BsChevronRight } from "react-icons/bs";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BsClipboard2CheckFill } from "react-icons/bs";
+import { TbCircleNumber1, TbCircleNumber2, TbCircleNumber3 } from "react-icons/tb";
+import { FaBookOpen, FaClipboardCheck } from "react-icons/fa";
+import { BsChevronDown } from "react-icons/bs";
+
+const chapters = [
+  {
+    title: "Bilangan Positif dan Negatif",
+    icon: TbCircleNumber1,
+    items: [{ title: "Materi", href: "/bab1_1" }, { title: "Kuis 1", href: "/bab1_kuis" }],
+    active: ["/bab1_1", "/bab1_2", "/bab1_kuis"],
+  },
+  {
+    title: "Penjumlahan dan Pengurangan",
+    icon: TbCircleNumber2,
+    items: [{ title: "Materi", href: "/bab2" }, { title: "Kuis 2", href: "/bab2_kuis" }],
+    active: ["/bab2", "/bab2_kuis"],
+  },
+  {
+    title: "Perkalian dan Pembagian",
+    icon: TbCircleNumber3,
+    items: [{ title: "Materi", href: "/bab3" }, { title: "Kuis 3", href: "/bab3_kuis" }],
+    active: ["/bab3", "/bab3_kuis"],
+  },
+];
 
 const SidebarC = () => {
-  const [open1, setOpen1] = useState(true);
-  const [submenuOpen1, setSubmenutOpen1] = useState(false);
-
-  const [submenuOpen2, setSubmenutOpen2] = useState(false);
-
-  const [submenuOpen3, setSubmenutOpen3] = useState(false);
-
-  const [submenuOpen4, setSubmenutOpen4] = useState(false);
-
   const pathname = usePathname();
+  const [collapsed, setCollapsed] = useState(false);
+  const [expanded, setExpanded] = useState<number | null>(() => {
+    const index = chapters.findIndex((chapter) => chapter.active.includes(pathname));
+    return index < 0 ? 0 : index;
+  });
 
   return (
-    <div className="flex mt-[5.7rem] h-screen bg-indigo-600 text-white">
-      <div
-        className={`h-[38rem] p-5 pt-8 overflow-y-auto overflow-x-hidden ${
-          open1 ? "w-74" : "w-[6rem]"
-        } duration-300 relative`}
-      >
-        <BsArrowLeftShort
-          className={`bg-white text-dark-purple text-3xl rounded-full absolute -right-[2px] top-9 border border-dark-purple cursor-pointer ${
-            !open1 && "rotate-180"
-          }`}
-          onClick={() => setOpen1(!open1)}
-        />
-        <div className="inline-flex">
-          <Image
-            src={Bilcon}
-            width={30}
-            height={30}
-            alt="logo"
-            className={`text-4xl rounded cursor-pointer block float-left mr-2 duration-500 ${
-              open1 && "rotate-[360deg]"
-            }`}
-          />
-          <h1
-            className={` origin-left font-medium text-2xl duration-300 ${
-              !open1 && "scale-0"
-            }`}
-          >
-            BILBUL
-          </h1>
-        </div>
-        <ul className="flex flex-col gap-2 w-fit">
-          <li>
-            {/* Bab 1 */}
-            <ul className="pt-2">
-              <>
-                <Link href="/bab1_1">
-                  <li
-                    className={`${
-                      open1 && "w-[275px]"
-                    }  text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white hover:text-teal-200 rounded-md 
-                ${pathname === "/bab1_1" && "bg-teal-600"}
-                ${pathname === "/bab1_2" && "bg-teal-600"}
-                ${pathname === "/bab1_kuis" && "bg-teal-600"}`}
-                    onClick={() => setSubmenutOpen2(!submenuOpen2)}
-                  >
-                    <span className="text-2xl block float-left">
-                      <TbCircleNumber1 />
-                    </span>
-                    <span
-                      className={`text-xs font-medium flex-1 ${
-                        !open1 && "hidden"
-                      }`}
-                    >
-                      Bilangan Positif Dan Negatif
-                    </span>
-                    {open1 && (
-                      <BsChevronRight
-                        className={`text-2xl ${
-                          submenuOpen2 && "rotate-90"
-                        } duration-300`}
-                      />
-                    )}
-                  </li>
-                </Link>
-                {submenuOpen2 && (
-                  <ul className={`${open1 && "ml-5"}`}>
-                    <Link href="/bab1_1">
-                      <li
-                        className={` text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white rounded-md ${
-                          pathname === "/bab1_1" && " bg-teal-500"
-                        } ${pathname === "/bab1_2" && " bg-teal-500"}`}
-                      >
-                        <span>
-                          <span className="text-2xl block float-left">
-                            <FaM />
-                          </span>
-                          <span
-                            className={`text-xs font-medium flex-1 ${
-                              !open1 && "hidden"
-                            }`}
-                          >
-                            Materi
-                          </span>
-                        </span>
-                      </li>
-                    </Link>
-
-                    <Link href="/bab1_kuis">
-                      <li
-                        className={` text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white rounded-md ${
-                          pathname === "/bab1_kuis" && " bg-teal-500"
-                        }`}
-                      >
-                        <span>
-                          <span className="text-2xl block float-left">
-                            <FaQ />
-                          </span>
-                          <span
-                            className={`text-xs font-medium flex-1 ${
-                              !open1 && "hidden"
-                            }`}
-                          >
-                            Kuis 1
-                          </span>
-                        </span>
-                      </li>
-                    </Link>
-                  </ul>
-                )}
-              </>
-            </ul>
-          </li>
-          <li>
-            {/* Bab 2 */}
-            <ul className="pt-2">
-              <>
-                <Link href="/bab2">
-                  <li
-                    className={`${
-                      open1 && "w-[275px]"
-                    } text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white hover:text-teal-200 rounded-md
-                ${pathname === "/bab2" && "bg-teal-600"}
-                ${pathname === "/bab2_kuis" && "bg-teal-600"}
-                `}
-                    onClick={() => setSubmenutOpen3(!submenuOpen3)}
-                  >
-                    <span className="text-2xl block float-left">
-                      <TbCircleNumber2 />
-                    </span>
-                    <span
-                      className={`text-xs font-medium flex-1 ${
-                        !open1 && "hidden"
-                      }`}
-                    >
-                      Penjumlahan Dan Pengurangan
-                    </span>
-                    {open1 && (
-                      <BsChevronRight
-                        className={`text-2xl ${
-                          submenuOpen3 && "rotate-90"
-                        } duration-300`}
-                      />
-                    )}
-                  </li>
-                </Link>
-                {submenuOpen3 && (
-                  <ul className={`${open1 && "ml-5"}`}>
-                    <Link href="/bab2">
-                      <li
-                        className={` text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white rounded-md ${
-                          pathname === "/bab2" && " bg-teal-500"
-                        }`}
-                      >
-                        <span>
-                          <span className="text-2xl block float-left">
-                            <FaM />
-                          </span>
-                          <span
-                            className={`text-xs font-medium flex-1 ${
-                              !open1 && "hidden"
-                            }`}
-                          >
-                            Materi
-                          </span>
-                        </span>
-                      </li>
-                    </Link>
-
-                    <Link href="/bab2_kuis">
-                      <li
-                        className={`text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white rounded-md ${
-                          pathname === "/bab2_kuis" && " bg-teal-500"
-                        }`}
-                      >
-                        <span>
-                          <span className="text-2xl block float-left">
-                            <FaQ />
-                          </span>
-                          <span
-                            className={`text-xs font-medium flex-1 ${
-                              !open1 && "hidden"
-                            }`}
-                          >
-                            Kuis 2
-                          </span>
-                        </span>
-                      </li>
-                    </Link>
-                  </ul>
-                )}
-              </>
-            </ul>
-          </li>
-
-          <li>
-            {/* Bab 3 */}
-            <ul className="pt-2">
-              <>
-                <Link href="/bab3">
-                  <li
-                    className={`${
-                      open1 && "w-[275px]"
-                    }  text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white hover:text-teal-200 rounded-md
-                ${pathname === "/bab3" && "bg-teal-600"}
-                ${pathname === "/bab3_kuis" && "bg-teal-600"}
-                `}
-                    onClick={() => setSubmenutOpen4(!submenuOpen4)}
-                  >
-                    <span className="text-2xl block float-left">
-                      <TbCircleNumber3 />
-                    </span>
-                    <span
-                      className={`text-xs font-medium flex-1 ${
-                        !open1 && "hidden"
-                      }`}
-                    >
-                      Perkalian Dan Pembagian
-                    </span>
-                    {open1 && (
-                      <BsChevronRight
-                        className={`text-2xl ${
-                          submenuOpen4 && "rotate-90"
-                        } duration-300`}
-                      />
-                    )}
-                  </li>
-                </Link>
-                {submenuOpen4 && (
-                  <ul className={`${open1 && "ml-5"}`}>
-                    <Link href="/bab3">
-                      <li
-                        className={`text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white rounded-md ${
-                          pathname === "/bab3" && " bg-teal-500"
-                        }`}
-                      >
-                        <span>
-                          <span className="text-2xl block float-left">
-                            <FaM />
-                          </span>
-                          <span
-                            className={`text-xs font-medium flex-1 ${
-                              !open1 && "hidden"
-                            }`}
-                          >
-                            Materi
-                          </span>
-                        </span>
-                      </li>
-                    </Link>
-
-                    <Link href="/bab3_kuis">
-                      <li
-                        className={` text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white rounded-md ${
-                          pathname === "/bab3_kuis" && " bg-teal-500"
-                        }`}
-                      >
-                        <span>
-                          <span className="text-2xl block float-left">
-                            <FaQ />
-                          </span>
-                          <span
-                            className={`text-xs font-medium flex-1 ${
-                              !open1 && "hidden"
-                            }`}
-                          >
-                            Kuis 3
-                          </span>
-                        </span>
-                      </li>
-                    </Link>
-                  </ul>
-                )}
-              </>
-            </ul>
-          </li>
-          <li>
-            {/* Ujian Akhir */}
-            <ul className="pt-2">
-              <>
-                <Link href="/ujian_akhir">
-                  <li
-                    className={`${
-                      open1 && "w-[275px]"
-                    }  text-sm flex items-center gap-x-4 cursor-pointer p-2 hover:bg-light-white hover:text-teal-200 rounded-md
-                ${pathname === "/ujian_akhir" && "bg-teal-600"}
-                `}
-                    onClick={() => setSubmenutOpen4(!submenuOpen4)}
-                  >
-                    <span className="text-2xl block float-left">
-                      <BsClipboard2CheckFill />
-                    </span>
-                    <span
-                      className={`text-xs font-medium flex-1 ${
-                        !open1 && "hidden"
-                      }`}
-                    >
-                      Ujian Akhir
-                    </span>
-                  </li>
-                </Link>
-              </>
-            </ul>
-          </li>
-        </ul>
+    <aside className={`sticky top-0 z-20 flex h-screen shrink-0 flex-col border-r border-slate-200 bg-white text-slate-700 shadow-sm transition-all duration-300 ${collapsed ? "w-[76px]" : "w-[280px]"}`}>
+      <div className={`flex h-20 items-center border-b border-slate-100 ${collapsed ? "justify-center px-2" : "gap-3 px-5"}`}>
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#123b59]">
+          <Image src={Bilcon} width={27} height={27} alt="Logo BILBUL" />
+        </span>
+        {!collapsed && <div className="min-w-0"><p className="font-extrabold tracking-wide text-[#123b59]">BILBUL</p><p className="text-[10px] font-semibold uppercase tracking-[.16em] text-slate-400">Ruang belajar</p></div>}
       </div>
-    </div>
+
+      <div className="flex-1 overflow-y-auto px-3 py-6">
+        {!collapsed && <p className="mb-3 px-3 text-[10px] font-bold uppercase tracking-[.18em] text-slate-400">Menu pembelajaran</p>}
+        <nav className="space-y-2">
+          {chapters.map((chapter, index) => {
+            const Icon = chapter.icon;
+            const isActive = chapter.active.includes(pathname);
+            const isOpen = expanded === index;
+            return (
+              <div key={chapter.title}>
+                <button type="button" title={collapsed ? chapter.title : undefined} onClick={() => collapsed ? setCollapsed(false) : setExpanded(isOpen ? null : index)} className={`flex w-full items-center gap-3 rounded-xl px-3 py-3 text-left transition ${isActive ? "bg-[#e8f4f6] text-[#126b7b]" : "text-slate-600 hover:bg-slate-50 hover:text-[#123b59]"} `}>
+                  <Icon className="h-5 w-5 shrink-0" />
+                  {!collapsed && <><span className="min-w-0 flex-1 text-xs font-bold leading-5">{chapter.title}</span><BsChevronDown className={`shrink-0 text-xs transition-transform ${isOpen ? "rotate-180" : ""}`} /></>}
+                </button>
+                {!collapsed && isOpen && <div className="ml-5 mt-1 space-y-1 border-l border-slate-200 pl-4">
+                  {chapter.items.map((item) => {
+                    const selected = pathname === item.href || (item.href === "/bab1_1" && pathname === "/bab1_2");
+                    const ItemIcon = item.title.startsWith("Kuis") ? FaClipboardCheck : FaBookOpen;
+                    return <Link key={item.href} href={item.href} className={`flex items-center gap-2 rounded-lg px-3 py-2.5 text-xs font-semibold transition ${selected ? "bg-[#123b59] text-white shadow-sm" : "text-slate-500 hover:bg-slate-100 hover:text-[#123b59]"}`}><ItemIcon className="text-sm" />{item.title}</Link>;
+                  })}
+                </div>}
+              </div>
+            );
+          })}
+          <Link href="/ujian_akhir" className={`flex items-center gap-3 rounded-xl px-3 py-3 text-xs font-bold transition ${pathname === "/ujian_akhir" ? "bg-[#123b59] text-white" : "text-slate-600 hover:bg-slate-50 hover:text-[#123b59]"}`} title={collapsed ? "Ujian Akhir" : undefined}>
+            <FaClipboardCheck className="h-5 w-5 shrink-0" />{!collapsed && "Ujian Akhir"}
+          </Link>
+        </nav>
+      </div>
+
+      <div className="border-t border-slate-100 p-3">
+        <button type="button" onClick={() => setCollapsed(!collapsed)} className="flex w-full items-center justify-center gap-2 rounded-xl px-3 py-3 text-xs font-bold text-slate-500 transition hover:bg-slate-100 hover:text-[#123b59]">
+          <span className="text-base">{collapsed ? "»" : "«"}</span>{!collapsed && "Perkecil menu"}
+        </button>
+      </div>
+    </aside>
   );
 };
 

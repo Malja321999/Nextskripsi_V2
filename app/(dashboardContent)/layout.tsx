@@ -1,12 +1,14 @@
 "use client";
+
 import SidebarC from "../component/SidebarC";
-import NavBar from "../component/Navbar";
 
 const DashboardContent = ({ children }: { children: React.ReactNode }) => {
   return (
-    <div className="h-screen flex justify-start items-start overflow-y-hidden overflow-x-hidden">
+    <div className="flex min-h-screen w-full items-start overflow-x-hidden bg-slate-50 text-slate-900">
       <SidebarC />
-      <div className="ml-[90rem] w-1 flex-1 p-4 text-white">{children}</div>
+      <main className="min-w-0 flex-1 p-3 sm:p-5 lg:p-7">
+        <div className="mx-auto w-full max-w-[1600px]">{children}</div>
+      </main>
     </div>
   );
 };

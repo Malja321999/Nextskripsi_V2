@@ -115,7 +115,7 @@ const Page = () => {
 
   return (
     <div
-      className={`bg-[#470d9f] md:h-[39.5rem] h-[40rem] md:w-[89.5rem] w-[41rem] mt-[5rem] mx-2 mb-5 p-10 flex flex-col relative rounded-md left-[-90.9rem] text-3xl overflow-y-scroll overflow-x-hidden`}
+      className={`bg-white border border-blue-100 shadow-sm min-h-[calc(100vh-6rem)] w-full max-w-6xl mt-4 mx-auto mb-6 p-4 sm:p-6 flex flex-col relative rounded-2xl text-base sm:text-lg overflow-y-auto overflow-x-hidden`}
     >
       <ButttonpnUP p={"/"} n={"/bab1_2"} />
 

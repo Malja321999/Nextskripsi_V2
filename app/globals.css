@@ -218,3 +218,53 @@ body {
   .auth-layout > div:has(> div.bg-teal-500) > div:last-child { padding: 28px 20px; }
   .auth-layout > div:not(:has(> div.bg-teal-500)) { padding: 24px 18px !important; }
 }
+
+
+/* Shared teacher workspace and quiz presentation */
+.teacher-layout, .quiz-layout {
+  min-height: 100svh;
+  width: 100%;
+  padding: clamp(14px, 2.4vw, 32px);
+  background: #f2f6fc;
+  color: #142f62;
+}
+.teacher-layout > div {
+  width: 100% !important;
+  max-width: 1500px;
+  min-height: calc(100svh - 64px);
+  height: auto !important;
+  margin: 0 auto !important;
+  padding: clamp(16px, 2.4vw, 30px) !important;
+  left: auto !important;
+  border: 1px solid #dce7f7;
+  border-radius: 22px;
+  background: #fff !important;
+  color: #17366f !important;
+  box-shadow: 0 16px 44px -32px rgba(20, 65, 140, .42);
+  overflow-x: auto;
+}
+.teacher-layout table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14px !important; }
+.teacher-layout th { background: #eaf2ff !important; color: #17366f; font-size: 13px !important; }
+.teacher-layout td, .teacher-layout th { padding: 12px 14px !important; border-color: #e1eaf7 !important; }
+.teacher-layout button { transition: .18s ease; }
+.quiz-layout > div {
+  width: min(100%, 980px) !important;
+  max-width: 980px;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: clamp(20px, 5vh, 64px) auto !important;
+  padding: clamp(18px, 3vw, 36px) !important;
+  left: auto !important;
+  border: 1px solid #d9e6f8;
+  border-radius: 24px;
+  background: #fff !important;
+  color: #15366f !important;
+  box-shadow: 0 22px 65px -42px rgba(20, 65, 140, .5);
+}
+.quiz-layout h1 { color: #123b83; font-size: clamp(26px, 4vw, 42px) !important; }
+.quiz-layout button { border-radius: 999px; }
+@media (max-width: 700px) {
+  .teacher-layout, .quiz-layout { padding: 12px; }
+  .teacher-layout > div { min-height: calc(100svh - 24px); }
+  .teacher-layout table { min-width: 620px; }
+}

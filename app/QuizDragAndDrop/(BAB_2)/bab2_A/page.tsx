@@ -88,9 +88,9 @@ const Page = () => {
     e.preventDefault();
   };
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
-      <div className="p-4 bg-white shadow rounded">
-        <div className="p-5 gap-5 flex flex-row bg-indigo-200 text-5xl">
+    <div className="min-h-[calc(100vh-5rem)] w-full flex flex-col items-center justify-start bg-slate-50 px-3 py-8 sm:px-6">
+      <div className="w-full max-w-6xl p-4 sm:p-6 bg-white border border-blue-100 shadow-lg rounded-2xl">
+        <div className="p-3 sm:p-5 gap-3 sm:gap-5 grid grid-cols-1 md:grid-cols-3 bg-blue-50 rounded-2xl text-lg sm:text-2xl">
           <div className="select-none flex flex-col gap-2 justify-items-center text-center">
             <div className="bg-red-500 p-5 rounded-md">3 + (-2)</div>
             <div className="bg-green-500 p-5 rounded-md">-14 + 5</div>
@@ -109,14 +109,14 @@ const Page = () => {
             <div
               onDrop={(e) => handleDrop(e, "soal1")}
               onDragOver={handleDragOver}
-              className="p-5 bg-red-400 rounded text-center font-bold h-[5.5rem] w-[7.5rem] flex justify-center items-center"
+              className="p-3 bg-white border-2 border-dashed border-blue-300 text-blue-900 rounded-xl text-center font-bold min-h-16 w-full flex justify-center items-center"
             >
               {buah1}
             </div>
             <div
               onDrop={(e) => handleDrop(e, "soal2")}
               onDragOver={handleDragOver}
-              className="p-5 bg-green-400 rounded text-center font-bold h-[5.5rem] w-[7.5rem] flex justify-center items-center"
+              className="p-3 bg-white border-2 border-dashed border-sky-300 text-blue-900 rounded-xl text-center font-bold min-h-16 w-full flex justify-center items-center"
             >
               {buah2}
             </div>

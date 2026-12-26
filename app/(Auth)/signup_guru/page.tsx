@@ -99,10 +99,14 @@ const SignUp = () => {
           <h1>Belajar Matematika <span>Lebih Mudah</span></h1>
           <p>Bergabunglah sebagai guru untuk membantu proses pembelajaran yang lebih baik.</p>
         </div>
-        <div className="auth-math-art" aria-hidden="true"><span>＋</span><span>×</span><span>÷</span><span>−</span><div className="auth-calculator-art">▦</div></div>
+        <div className="auth-math-art" aria-hidden="true">
+          <span className="auth-math-symbol auth-symbol-plus">＋</span><span className="auth-math-symbol auth-symbol-times">×</span><span className="auth-math-symbol auth-symbol-divide">÷</span>
+          <div className="auth-calculator-illustration"><div className="auth-calculator-screen" /><div className="auth-calculator-keys"><i/><i/><i/><i/><i/><i/><i/><i/><i/></div></div>
+        </div>
         <p className="auth-intro-caption">Platform Pembelajaran Matematika Interaktif untuk Siswa SMP</p>
       </section>
       <section className="auth-register-card">
+        <div className="auth-mobile-brand"><Image src={Bilcon} alt="Logo Nextskripsi" className="auth-mobile-brand-logo" /><span>BILANGAN BULAT</span></div>
         <form className="auth-form-stack" onSubmit={handleSubmit(onSubmit)}>
           <h2 className="auth-form-heading">Daftar Akun Guru<span>Buat akun untuk mengajar di Nextskripsi v2</span></h2>
           <div>
@@ -263,7 +267,7 @@ const SignUp = () => {
             >
               Konfirmasi Password
             </label>
-            <div className="flex justify-between items-center">
+            <div className="auth-password-field">
               <Controller
                 name="confirmPassword"
                 control={control}

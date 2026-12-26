@@ -88,9 +88,9 @@ const SignIn = ({ searchParams }: any) => {
   };
 
   return (
-    <div className="bg-teal-500 h-[35rem] w-[60rem] mt-[5rem] rounded-md p-2 flex flex-row gap-5 items-center justify-center text-white mx-auto">
+    <main className="auth-signin-shell">
       {/* pengenalan aplikasi */}
-      <div className="bg-blue-700 h-fit p-6 rounded-md flex flex-col gap-2 justify-center items-center w-1/2">
+      <section className="auth-signin-intro">
         <div className="text-white">
           <h1 className="bg-white p-2 rounded-md text-teal-500 flex justify-start text-left text-2xl font-bold md:w-[412px] w-auto">
             BILANGAN BULAT KELAS VII SMP
@@ -120,15 +120,15 @@ const SignIn = ({ searchParams }: any) => {
           </ul>
         </div>
         {/* Image Home */}
-        <div className="md:flex hidden w-[32rem] rounded-3xl mx-7">
+        <div className="auth-signin-illustration">
           <div className="mx-auto">
             <Image src={GHome} alt="gambar home" width={350} />
           </div>
         </div>
-      </div>
+      </section>
       {/* input login */}
-      <div className="h-screen w-auto flex justify-center items-center flex-col">
-        <div className="bg-white w-[60vh] shadow-md border border-gray-500 rounded-lg max-w-sm p-4 sm:p-6 lg:p-8 dark:bg-gray-800 dark:border-gray-700">
+      <section className="auth-signin-form-panel">
+        <div className="auth-signin-form-card">
           <form className="space-y-6" onSubmit={handleSubmit(onSubmit)}>
             <h2 className="dark:text-white mb-5 text-center text-2xl font-bold leading-9 tracking-tight">
               <div className="w-10 h-10 flex justify-center items-center mx-auto ">
@@ -140,7 +140,7 @@ const SignIn = ({ searchParams }: any) => {
               </div>
               <span className="text-black dark:text-white">Login Guru </span>{" "}
               <br />
-              <span className="text-teal-500">BILANGAN BULAT</span>
+              <span className="text-blue-600">BILANGAN BULAT</span>
             </h2>
             <div className="text-sm font-medium text-gray-900 block mb-2 dark:text-gray-300">
               <label htmlFor="nisn">NIP</label>
@@ -200,8 +200,9 @@ const SignIn = ({ searchParams }: any) => {
                 />
 
                 <button
-                  onClick={() => setShowPassword(!showPassword)} //setShowPassword)}
-                  className="ml-2 p-2 w-fit h-fit flex justify-center items-center rounded-lg bg-gray-100 border-2 border-gray-500 text-center text-sm text-black font-mono cursor-pointer"
+                  type="button"
+                  onClick={() => setShowPassword(!showPassword)}
+                  className="auth-password-toggle"
                 >
                   {showPassword ? "hide" : "show"}
                 </button>
@@ -216,7 +217,7 @@ const SignIn = ({ searchParams }: any) => {
               <button
                 disabled={isLoading}
                 type="submit"
-                className="w-[20rem] text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+                className="auth-primary-button"
               >
                 {isLoading ? "Loading..." : "Masuk"}
               </button>
@@ -262,8 +263,8 @@ const SignIn = ({ searchParams }: any) => {
             </div> */}
           </form>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
   );
 };
 

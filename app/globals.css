@@ -645,3 +645,5 @@ body:has(.auth-signin-shell),body:has(.auth-register-shell){background:#eaf2ff!i
 .auth-signin-intro,.auth-register-intro{padding:28px 25px!important}
 .auth-signin-form-panel,.auth-register-card{padding:28px 24px!important}
 }
+
+.auth-brand-book{display:block;width:62px!important;height:62px!important;color:#fff!important;fill:currentColor;}

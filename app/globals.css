@@ -268,3 +268,21 @@ body {
   .teacher-layout > div { min-height: calc(100svh - 24px); }
   .teacher-layout table { min-width: 620px; }
 }
+
+
+/* Legacy lesson pages: normalize fixed desktop dimensions inside the new shell */
+.dashboard-page { min-width: 0; width: 100%; }
+.dashboard-page > div {
+  box-sizing: border-box;
+  width: min(100%, 1280px) !important;
+  max-width: 100% !important;
+  left: auto !important;
+  right: auto !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+.dashboard-page img, .dashboard-page iframe { max-width: 100%; }
+@media (max-width: 768px) {
+  .dashboard-page > div { height: auto !important; min-height: 0 !important; }
+  .dashboard-page table { display: block; max-width: 100%; overflow-x: auto; }
+}

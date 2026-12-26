@@ -103,7 +103,7 @@ export default function NavQuestions({
               </div>
               = Belum dijawab
             </div>
-            <div className="flex justify-between w-[14rem]">
+            <div className="flex w-full items-center gap-2">
               <div className="w-16 rounded-md border border-blue-200 bg-blue-100 px-2 py-1 text-center text-xs text-blue-900">
                 Biru
               </div>
@@ -114,12 +114,13 @@ export default function NavQuestions({
       </div>
       <div className="w-full flex justify-center items-center">
         {allQuestionsAnswered() ? (
-          <div
+          <button
+            type="button"
             onClick={() => calculatePoints()}
             className="w-full rounded-xl bg-blue-700 px-4 py-3 text-center text-sm font-extrabold text-white shadow-sm transition hover:bg-blue-800"
           >
             Submit Quiz
-          </div>
+          </button>
         ) : (
           <div></div>
         )}

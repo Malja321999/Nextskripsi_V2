@@ -435,3 +435,18 @@ body { min-height:100%; width:100%; overflow-x:hidden; background:#edf4ff; color
  .teacher-layout > div > div:first-child > div > div > div:nth-child(2) a button { justify-content:center; }
  .teacher-layout > div > div:nth-child(2) { min-height:0!important; padding:14px!important; }
 }
+
+/* Registration screens follow the same split-panel composition as the login screens. */
+.auth-register-shell { display:grid!important; grid-template-columns:minmax(0,.92fr) minmax(380px,1fr); align-items:stretch!important; gap:0!important; width:min(100%,1080px)!important; min-height:min(760px,calc(100svh - 48px))!important; margin:24px auto!important; padding:0!important; overflow:hidden; border:1px solid #d6e4fa; border-radius:28px; background:#fff; box-shadow:0 24px 70px -38px rgba(20,65,140,.48); }
+.auth-register-intro { position:relative; display:flex; min-width:0; flex-direction:column; justify-content:space-between; gap:24px; overflow:hidden; padding:clamp(28px,4vw,52px); background:linear-gradient(145deg,#082d78 0%,#0756bd 65%,#2485ed 100%); color:#fff; }
+.auth-register-intro h1 { max-width:440px; margin-top:18px; color:#fff; font-size:clamp(28px,3.5vw,44px); font-weight:900; line-height:1.12; letter-spacing:-.03em; }
+.auth-register-intro h1 span { display:block; color:#8bc5ff; }
+.auth-register-art { display:flex; align-items:center; justify-content:space-between; max-width:360px; color:#8cc7ff; font-size:clamp(40px,6vw,76px); font-weight:800; opacity:.85; }
+.auth-register-card { width:100%!important; max-width:none!important; min-width:0; margin:0!important; padding:clamp(24px,4vw,48px)!important; border:0!important; border-radius:0!important; box-shadow:none!important; overflow-y:auto; }
+.auth-register-card form { max-width:460px; margin:0 auto; }
+.auth-register-card .auth-password-toggle { display:flex; flex:0 0 42px; width:42px; height:42px; min-height:42px; align-items:center; justify-content:center; padding:0; border:1px solid #cbdaf3; border-radius:11px; background:#f3f7ff; color:#31558e; font-size:17px; }
+@media(max-width:760px) {
+ .auth-register-shell { display:grid!important; grid-template-columns:minmax(0,1fr); width:100%!important; min-height:0!important; margin:0!important; border:0; border-radius:0; box-shadow:none; }
+ .auth-register-intro { display:none; }
+ .auth-register-card { width:min(100%,560px)!important; margin:16px auto!important; padding:24px 20px!important; border:1px solid #d6e4fa!important; border-radius:22px!important; box-shadow:0 18px 48px -34px rgba(20,65,140,.45)!important; }
+}

@@ -488,3 +488,14 @@ body { min-height:100%; width:100%; overflow-x:hidden; background:#edf4ff; color
  .profile-page > div > div:first-child { width:100%; max-width:none; min-height:0; }
  .profile-page > div > div:nth-child(2) { padding:14px!important; }
 }
+
+/* Quiz routes share the same application navigation and responsive content canvas. */
+.quiz-layout { display:block; min-height:100svh; width:100%; padding:0; background:#edf4ff; color:#17366f; }
+.quiz-layout > main { min-width:0; flex:1; }
+.quiz-layout > main > div { min-height:calc(100svh - 24px); }
+.quiz-layout .quiz-layout { padding:0; }
+.cpl-layout { min-height:100svh; width:100%; background:#edf4ff; }
+.cpl-page { min-width:0; }
+@media(max-width:760px) {
+ .quiz-layout > main > div { min-height:0; align-items:flex-start; padding-top:20px; }
+}

@@ -70,7 +70,10 @@ export default function SidebarC() {
 
       <div className="space-y-1.5 pt-4">
         {!collapsed && <p className="mb-2 px-3 text-[10px] font-bold uppercase tracking-[.18em] text-blue-200/60">Akun</p>}
-        <Link href="/ujian_akhir" onClick={closeMobile} className={linkClass(pathname === "/ujian_akhir")}>
+        <Link href="/capem" onClick={closeMobile} className={linkClass(pathname === "/capem")}>
+          <FaBookOpen className="h-4 w-4 shrink-0" />{!collapsed && <span>Kurikulum</span>}
+        </Link>
+      <Link href="/ujian_akhir" onClick={closeMobile} className={linkClass(pathname === "/ujian_akhir")}>
           <FaClipboardCheck className="h-4 w-4 shrink-0" />{!collapsed && <span>Ujian</span>}
         </Link>
         <Link href="/profile" onClick={closeMobile} className={linkClass(pathname === "/profile")}>

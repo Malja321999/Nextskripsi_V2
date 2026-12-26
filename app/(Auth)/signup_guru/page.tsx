@@ -2,7 +2,7 @@
 import Bilcon from "../../asset/Bilcon.svg";
 import Image from "next/image";
 import { useState } from "react";
-import { FaEye, FaEyeSlash } from "react-icons/fa";
+import { FaBookOpen, FaEye, FaEyeSlash } from "react-icons/fa";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Input } from "@material-tailwind/react";
@@ -92,7 +92,7 @@ const SignUp = () => {
     <main className="auth-register-shell text-black dark:text-white">
       <section className="auth-register-intro">
         <div className="auth-brand-lockup">
-          <Image src={Bilcon} alt="Logo Nextskripsi" className="auth-brand-logo" />
+          <FaBookOpen className="auth-brand-logo auth-brand-book" aria-hidden="true" />
           <span>Nextskripsi v2</span>
         </div>
         <div className="auth-intro-copy">

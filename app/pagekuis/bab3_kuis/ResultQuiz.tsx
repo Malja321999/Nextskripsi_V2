@@ -16,8 +16,8 @@ const ResultQuiz = ({
     window.location.reload();
   }
   return (
-    <div className="flex justify-center items-center h-screen w-full -ml-[7rem]">
-      <div className="w-full mx-20 bg-teal-500 rounded-md p-2 shadow-md text-4xl m-5">
+    <div className="flex justify-center items-center min-h-dvh w-full -ml-[7rem]">
+      <div className="w-full mx-2 md:mx-20 bg-teal-500 rounded-md p-2 shadow-md text-4xl m-5">
         <h1 className="font-bold bg-sky-700 rounded-md border-4 border-white  text-center p-5 w-full mb-5">
           Kuis Selesai!
         </h1>
@@ -79,7 +79,7 @@ const ResultQuiz = ({
           <div className="mt-5 w-full flex flex-row gap-[10rem] justify-center items-center">
             <div>
               <Link href={"/bab3"}>
-                <button className="mx-auto bg-yellow-400 hover:bg-yellow-300 rounded-md w-[20rem] p-5 text2-xl font-bold text-2xl text-black">
+                <button className="mx-auto bg-yellow-400 hover:bg-yellow-300 rounded-md w-full max-w-[20rem] p-5 text2-xl font-bold text-2xl text-black">
                   Kembali Ke Bab 3
                 </button>
               </Link>
@@ -87,7 +87,7 @@ const ResultQuiz = ({
             {Pass ? (
               <div>
                 <Link href={"/ujian_akhir"}>
-                  <button className="mx-auto bg-yellow-400 hover:bg-yellow-300 rounded-md w-[20rem] p-5 text2-xl font-bold text-2xl text-black">
+                  <button className="mx-auto bg-yellow-400 hover:bg-yellow-300 rounded-md w-full max-w-[20rem] p-5 text2-xl font-bold text-2xl text-black">
                     Lanjutkan <br /> Ulangan Akhir
                   </button>
                 </Link>
@@ -96,7 +96,7 @@ const ResultQuiz = ({
               <div>
                 <button
                   onClick={() => ResetQuiz()}
-                  className="mx-auto bg-yellow-400 hover:bg-yellow-300 rounded-md w-[20rem] p-5 text-2xl font-bold text-black"
+                  className="mx-auto bg-yellow-400 hover:bg-yellow-300 rounded-md w-full max-w-[20rem] p-5 text-2xl font-bold text-black"
                 >
                   Ulang Kuis
                 </button>

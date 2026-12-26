@@ -336,7 +336,7 @@ const Page = () => {
                     ketika kamu sudah menjawab semua pertanyaan.
                   </div>
                   <div className="hidden mt-5 flex-col px-[20rem] gap-2 justify-center">
-                    <div className="bg-yellow-500 p-4 rounded-md text-black font-bold text-5xl w-fit">
+                    <div className="bg-yellow-500 p-4 rounded-md text-black font-bold text-2xl md:text-5xl w-fit">
                       Contoh :
                     </div>
                     <Image

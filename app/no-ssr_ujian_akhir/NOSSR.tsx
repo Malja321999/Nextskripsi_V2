@@ -195,10 +195,10 @@ function NOSSR() {
     documentTitle: `${search || "Semua Kelas"}`,
   });
   return (
-    <div className="px-3 py-0 w-[85rem] rounded-md">
+    <div className="px-3 py-0 w-full max-w-[85rem] rounded-md">
       <div className={`mt-0 rounded-md overflow-y-auto h-[30rem]`}>
         {IsLoading ? (
-          <div className="flex justify-center items-center text-center text-black font-bold text-9xl">
+          <div className="flex justify-center items-center text-center text-black font-bold text-4xl md:text-9xl">
             Loading...
           </div>
         ) : (
@@ -322,7 +322,7 @@ function NOSSR() {
         onRequestClose={() => setModalIsOpen(false)}
         contentLabel="Video Modal"
         /* closeTimeoutMS={500} */
-        className="flex justify-center items-center text-5xl p-5 rounded-md w-fit"
+        className="flex justify-center items-center text-2xl md:text-5xl p-5 rounded-md w-fit"
         style={{
           overlay: {
             backgroundColor: "rgba(0,0,0,0.7)",
@@ -348,7 +348,7 @@ function NOSSR() {
           </h1>
 
           <iframe
-            className="w-[38rem] h-[25rem] rounded-md"
+            className="w-full max-w-[38rem] h-[25rem] rounded-md"
             loading="lazy"
             src="https://www.canva.com/design/DAGE6nXV6FY/o0-Xg_uhhv8oU5mEts8OVg/view?embed"
             allowFullScreen

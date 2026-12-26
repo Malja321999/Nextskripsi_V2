@@ -144,7 +144,7 @@ export default function Quiz() {
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
       <div className="p-4 bg-indigo-300 shadow rounded flex flex-col gap-2">
-        <div className="bg-yellow-500 p-4 rounded-md text-black font-bold text-5xl w-fit">
+        <div className="bg-yellow-500 p-4 rounded-md text-black font-bold text-2xl md:text-5xl w-fit">
           Contoh :
         </div>
         <table className="text-center w-full max-w-[80rem] h-[5rem] text-black text-base">

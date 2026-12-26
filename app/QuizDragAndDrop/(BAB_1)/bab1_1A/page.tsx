@@ -68,7 +68,7 @@ export default function Quiz() {
         <div
           onDrop={(e) => handleDrop(e, "numbers")}
           onDragOver={handleDragOver}
-          className="grid grid-cols-3 gap-4 mb-4 p-4 bg-indigo-200 rounded w-[40rem] h-[12rem]"
+          className="grid grid-cols-3 gap-4 mb-4 p-4 bg-indigo-200 rounded w-full max-w-[40rem] h-[12rem]"
         >
           {numbers.map((number, index) => (
             <div
@@ -85,7 +85,7 @@ export default function Quiz() {
           <div
             onDrop={(e) => handleDrop(e, "negative")}
             onDragOver={handleDragOver}
-            className="p-4 bg-gray-800 rounded h-[10rem] w-[20rem]"
+            className="p-4 bg-gray-800 rounded h-[10rem] w-full max-w-[20rem]"
           >
             Taruh Bilangan Negatif Disini
             <div className="flex flex-wrap gap-2">
@@ -104,7 +104,7 @@ export default function Quiz() {
           <div
             onDrop={(e) => handleDrop(e, "positive")}
             onDragOver={handleDragOver}
-            className="p-4 bg-red-500 rounded h-[10rem] w-[20rem]"
+            className="p-4 bg-red-500 rounded h-[10rem] w-full max-w-[20rem]"
           >
             Taruh Bilangan Positif Disini
             <div className="flex flex-wrap gap-2">

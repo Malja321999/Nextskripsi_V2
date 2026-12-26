@@ -105,8 +105,8 @@ const GantiSandi = () => {
       <div className="flex justify-left items-center">
         <div
           className={`${
-            Collapse ? "w-[15rem]" : "w-[5rem]"
-          } transition-all duration-300 transform shadow-lg peer-checked:translate-x-0 bg-indigo-600 p-5 rounded-md h-screen flex justify-left items-start mt-[4.5rem]
+            Collapse ? "w-full max-w-[15rem]" : "w-[5rem]"
+          } transition-all duration-300 transform shadow-lg peer-checked:translate-x-0 bg-indigo-600 p-5 rounded-md min-h-dvh flex justify-left items-start mt-[4.5rem]
           `}
         >
           <div>

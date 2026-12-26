@@ -7,7 +7,7 @@ const BAb4_Kuis_Page = () => {
   return (
     <div className="h-[calc(100dvh-7rem)] w-full mt-24 md:mx-2 mb-5 p-5 relative rounded-md text-3xl text-white flex justify-center items-center overflow-x-auto">
       <div className="bg-emerald-600 w-full h-full mx-auto rounded-md shadow-md text-justify">
-        <h1 className="text-center text-5xl p-5 px-10 font-bold">
+        <h1 className="text-center text-2xl md:text-5xl p-5 px-10 font-bold">
           UJIAN AKHIR
         </h1>
         {/* garis green */}
@@ -36,7 +36,7 @@ const BAb4_Kuis_Page = () => {
         <div className="flex justify-center items-center">
           <button
             onClick={() => router.replace("/pagekuis/kuis_akhir")}
-            className="mt-3 bg-yellow-300 hover:bg-yellow-200 rounded-md w-[20rem] p-5 text-2xl font-bold text-black"
+            className="mt-3 bg-yellow-300 hover:bg-yellow-200 rounded-md w-full max-w-[20rem] p-5 text-2xl font-bold text-black"
           >
             Mulai Ujian Akhir
           </button>

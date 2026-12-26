@@ -11,7 +11,7 @@ const Paraf = () => {
           height: "100%",
           backgroundRepeat: "no-repeat",
         }}
-        className="w-screen h-screen bg-scroll flex justify-between items-center"
+        className="w-screen min-h-dvh bg-scroll flex justify-between items-center"
       >
         <div className="overscroll-contain text-justify text-white w-100 my-10 mx-[20px] p-20">
           Lorem ipsum dolor sit, amet consectetur adipisicing elit. Modi minus

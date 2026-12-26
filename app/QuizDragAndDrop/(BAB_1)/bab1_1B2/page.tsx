@@ -53,7 +53,7 @@ export default function Quiz() {
         <div
           onDrop={(e) => handleDrop(e, "numbers")}
           onDragOver={handleDragOver}
-          className="grid grid-cols-3 gap-4 mb-4 p-4 bg-indigo-200 rounded w-[40rem] h-[12rem]"
+          className="grid grid-cols-3 gap-4 mb-4 p-4 bg-indigo-200 rounded w-full max-w-[40rem] h-[12rem]"
         >
           {numbers.map((number, index) => (
             <div

@@ -249,7 +249,7 @@ const Page = () => {
             <div className="mt-2">
               {N === 3 && (
                 <div>
-                  <h1 className="p-2 w-[30rem]">
+                  <h1 className="p-2 w-full max-w-[30rem]">
                     Perhatikan dua buah bilangan berikut:
                   </h1>
                   <h2 className="p-2 border-2 border-teal-400 bg-white font-bold flex justify-center items-center text-center">
@@ -330,7 +330,7 @@ const Page = () => {
                           key={number}
                           className="flex flex-row gap-2 text-center justify-center items-center"
                         >
-                          <div className="text-5xl text-center p-2 mb-[15px]">
+                          <div className="text-2xl md:text-5xl text-center p-2 mb-[15px]">
                             &lt;
                           </div>
                           <div

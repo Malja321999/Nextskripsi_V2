@@ -19,19 +19,19 @@ const Home = () => {
   const { modalIsOpen, setModalIsOpen } = useAppContext();
 
   return (
-    <div className="md:h-screen h-[77vh] w-auto flex flex-col justify-center items-center md:mt-0 mt-24 overflow-y-auto">
+    <div className="min-h-dvh w-full px-3 pb-8 flex flex-col justify-center items-center md:mt-0 mt-24 overflow-y-auto">
       {/* Judul */}
-      <div className="flex justify-center items-center md:w-1/2 w-fit md:mt-20 mt-[21rem]">
+      <div className="flex justify-center items-center w-full md:w-1/2 md:mt-20 mt-4">
         <div className="text-white">
-          <h1 className="flex justify-start text-left text-5xl font-bold md:w-[412px] w-auto">
+          <h1 className="flex justify-start text-left text-2xl md:text-5xl font-bold w-full">
             BILANGAN BULAT KELAS VII SMP
           </h1>
-          <p className="font-medium flex text-justify md:w-[400px] w-[380px] my-2">
+          <p className="font-medium flex text-justify md:w-[400px] w-full max-w-[380px] my-2">
             Pembelajaran online untuk Kelas VII SMP. Media pembelajaran yang
             membuat proses belajar menjadi menyenangkan dan menarik bagi siswa
             dalam mempelajari Bilangan Bulat.
           </p>
-          <ul className="flex justify-start items-center gap-2 w-[420px]">
+          <ul className="flex justify-start items-center gap-2 w-full max-w-[420px]">
             <li className="flex justify-start items-center">
               <Icon.FaCheckCircle />
               Daring
@@ -75,7 +75,7 @@ const Home = () => {
           </ul>
         </div>
         {/* Image Home */}
-        <div className="md:flex hidden w-[32rem] rounded-3xl mx-7">
+        <div className="md:flex hidden w-full max-w-[32rem] rounded-3xl mx-7">
           <div className="mx-auto">
             <Image src={GHome} alt="gambar home" width={350} />
           </div>
@@ -83,11 +83,11 @@ const Home = () => {
       </div>
       {/* Menu */}
       <div>
-        <ul className="md:flex justify-between items-center md:w-fit w-full p-1 bg-indigo-600 dark:bg-[#111827] border-10 rounded-3xl mx-auto mt-5 mb-16 border-2 border-teal-300 dark:border-[#0d6efd]">
+        <ul className="grid grid-cols-2 md:flex justify-between items-center md:w-fit w-full p-1 bg-indigo-600 dark:bg-[#111827] border-10 rounded-3xl mx-auto mt-5 mb-16 border-2 border-teal-300 dark:border-[#0d6efd]">
           {session?.user?.role === "admin" ? (
             <li>
               <Link href={"/halaman_guru/data_siswa"}>
-                <button className="w-[12rem] p-5 text-center m-5 flex flex-col justify-center items-center rounded-lg bg-amber-500 hover:bg-teal-300 shadow-2xl cursor-pointer font-bold">
+                <button className="w-auto md:w-[12rem] p-3 md:p-5 text-center m-2 md:m-5 flex flex-col justify-center items-center rounded-lg bg-amber-500 hover:bg-teal-300 shadow-2xl cursor-pointer font-bold">
                   <GiTeacher className="w-[35px] h-[35px]" />
                   Halaman Guru
                 </button>
@@ -98,7 +98,7 @@ const Home = () => {
           )}
           <li>
             <Link href={"/capem"}>
-              <button className="w-[12rem] p-5 text-center m-5 flex flex-col justify-center items-center  rounded-lg bg-[#dc3545] hover:bg-teal-300 shadow-2xl cursor-pointer font-bold">
+              <button className="w-auto md:w-[12rem] p-3 md:p-5 text-center m-2 md:m-5 flex flex-col justify-center items-center  rounded-lg bg-[#dc3545] hover:bg-teal-300 shadow-2xl cursor-pointer font-bold">
                 <FaFlag className="w-[35px] h-[35px]" />
                 Kurikulum
               </button>
@@ -108,7 +108,7 @@ const Home = () => {
             <Link href={"/bab1_1"}>
               <button
                 onClick={() => setModalIsOpen(true)}
-                className="w-[12rem] p-5 text-center m-5 flex flex-col justify-center items-center rounded-lg bg-emerald-600 hover:bg-teal-300 shadow-2xl cursor-pointer font-bold"
+                className="w-auto md:w-[12rem] p-3 md:p-5 text-center m-2 md:m-5 flex flex-col justify-center items-center rounded-lg bg-emerald-600 hover:bg-teal-300 shadow-2xl cursor-pointer font-bold"
               >
                 <BsListUl className="w-[35px] h-[35px]" />
                 Materi
@@ -117,7 +117,7 @@ const Home = () => {
           </li>
           <li>
             <Link href={"/profile"}>
-              <button className="w-[12rem] p-5 text-center m-5 flex flex-col justify-center items-center rounded-lg bg-[#0dcaf0] hover:bg-teal-300 shadow-2xl cursor-pointer font-bold">
+              <button className="w-auto md:w-[12rem] p-3 md:p-5 text-center m-2 md:m-5 flex flex-col justify-center items-center rounded-lg bg-[#0dcaf0] hover:bg-teal-300 shadow-2xl cursor-pointer font-bold">
                 <MdAccountCircle className="w-[35px] h-[35px]" />
                 Profil
               </button>
@@ -126,7 +126,7 @@ const Home = () => {
 
           <li>
             <Link href={"/about"}>
-              <button className="w-[12rem] p-5 text-center m-5 flex flex-col justify-center items-center rounded-lg bg-indigo-500 hover:bg-teal-300 shadow-2xl cursor-pointer font-bold">
+              <button className="w-auto md:w-[12rem] p-3 md:p-5 text-center m-2 md:m-5 flex flex-col justify-center items-center rounded-lg bg-indigo-500 hover:bg-teal-300 shadow-2xl cursor-pointer font-bold">
                 <BsFillInfoSquareFill className="w-[35px] h-[35px]" />
                 Tentang
               </button>

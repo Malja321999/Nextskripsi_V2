@@ -26,7 +26,7 @@ export default function PageadminRevalidate() {
   return (
     <div className="w-3/6 h-96 bg-gray-300 rounded-[12px] flex flex-col justify-center items-center mr-5">
       <h1
-        className={`text-5xl font-bold ${
+        className={`text-2xl md:text-5xl font-bold ${
           status === "Revalidate Success" ? "text-teal-500" : "text-rose-500"
         }`}
       >

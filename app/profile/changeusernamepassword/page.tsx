@@ -128,14 +128,14 @@ const ChangeUsername = () => {
   };
 
   return (
-    <div className="h-screen w-screen flex justify-center items-center text-black">
+    <div className="min-h-dvh w-screen flex justify-center items-center text-black">
       <div className="w-1/2 h-fit rounded-md bg-gray-100 shadow-lg justify-center items-center mt-20">
         <div className="h-fit w-full justify-center flex items-center pt-2">
           <span className="text-3xl text-center font-mono font-semibold bg-teal-300 p-3 rounded-lg">
             Selamat Datang <br /> {userName}
           </span>
         </div>
-        <div className="w-fit hfit ml-[14.5rem] text-xl mt-4 p-2 border-2 border-fuchsia-500">
+        <div className="w-fit hfit mx-auto text-xl mt-4 p-2 border-2 border-fuchsia-500">
           <div className="font-bold">Email: {userEmail}</div>
           <div className="font-bold">Nama Pengguna: {userName}</div>
         </div>

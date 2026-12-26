@@ -8,7 +8,7 @@ const CardFinishRead = () => {
   return (
     <button
       onClick={() => setFinishReading(!FinishReading)}
-      className="ml-[15.3rem] hover:bg-teal-400 text-5xl bg-teal-600 p-5 w-fit rounded-md mt-10 mb-2 font-bold flex justify-between gap-2"
+      className="mx-auto hover:bg-teal-400 text-2xl md:text-5xl bg-teal-600 p-5 w-fit rounded-md mt-10 mb-2 font-bold flex justify-between gap-2"
     >
       <span>
         {FinishReading ? <BsFillBookmarkCheckFill /> : <BsBookmark />}

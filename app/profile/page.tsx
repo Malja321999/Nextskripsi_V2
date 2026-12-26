@@ -76,10 +76,10 @@ export default function ProfilePage() {
   }
 
   return (
-    <div className="flex justify-start items-start h-screen mt-28">
-      <div className="flex gap-5 px-5">
+    <div className="flex justify-start items-start min-h-dvh mt-28 px-2">
+      <div className="flex flex-col lg:flex-row gap-5 w-full items-center lg:items-start">
         {/* Profile */}
-        <div className="p-5 w-[20rem] h-[37rem] flex justify-start items-start bg-[url('/profileBackground.png')] rounded-3xl">
+        <div className="p-5 w-full max-w-[20rem] h-[37rem] flex justify-start items-start bg-[url('/profileBackground.png')] rounded-3xl">
           <ul className="flex flex-col gap-5 mx-auto">
             <li>
               {!adagambar ? (
@@ -114,7 +114,7 @@ export default function ProfilePage() {
                 </span>
                 {userNisn}
               </h2>
-              <div className="h-1 w-[17rem] bg-white rounded-md"></div>
+              <div className="h-1 w-full max-w-[17rem] bg-white rounded-md"></div>
               <h6 className="mt-10">
                 <span className="font-bold text-lg">Email : </span>
                 {userEmail} <br />
@@ -132,7 +132,7 @@ export default function ProfilePage() {
           </ul>
         </div>
         {/* Pengaturan */}
-        <div className="w-[72rem] h-[37rem] bg-gradient-to-r from-purple-500 to-pink-500 p-5 rounded-md flex flex-col">
+        <div className="w-full max-w-[72rem] h-[37rem] bg-gradient-to-r from-purple-500 to-pink-500 p-5 rounded-md flex flex-col">
           <div className="text-black overflow-hidden mb-5 rounded-md shadow w-full h-[80rem] border-4 border-gray-500">
             {snapshotFirestore.map((data) => (
               <table key={data.id} className="w-full h-full text-4xl">

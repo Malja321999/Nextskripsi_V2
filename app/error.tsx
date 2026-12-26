@@ -13,8 +13,8 @@ export default function Error({
     /*   reset(); */
   }, [error]);
   return (
-    <div className="bg-white flex flex-col gap-2 justify-center items-center place-items-center text-center rounded-md h-screen p-20">
-      <h1 className="bg-rose-500 text-center text-9xl p-5 rounded-md w-fit">
+    <div className="bg-white flex flex-col gap-2 justify-center items-center place-items-center text-center rounded-md min-h-dvh p-20">
+      <h1 className="bg-rose-500 text-center text-4xl md:text-9xl p-5 rounded-md w-fit">
         Something went wrong!
       </h1>
       <button

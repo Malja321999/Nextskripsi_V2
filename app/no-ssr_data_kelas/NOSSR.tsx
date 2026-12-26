@@ -216,10 +216,10 @@ function NOSSR() {
   }
 
   return (
-    <div className="px-3 py-0 w-[85rem] rounded-md">
+    <div className="px-3 py-0 w-full max-w-[85rem] rounded-md">
       <div className={`mt-0 rounded-md overflow-y-auto h-[30rem]`}>
         {IsLoading ? (
-          <div className="flex justify-center items-center text-center text-black font-bold text-9xl">
+          <div className="flex justify-center items-center text-center text-black font-bold text-4xl md:text-9xl">
             Loading...
           </div>
         ) : (
@@ -312,7 +312,7 @@ function NOSSR() {
         onRequestClose={() => setModalIsOpen(false)}
         contentLabel="Video Modal"
         /* closeTimeoutMS={500} */
-        className="flex justify-center items-center text-5xl p-5 rounded-md w-fit"
+        className="flex justify-center items-center text-2xl md:text-5xl p-5 rounded-md w-fit"
         style={{
           overlay: {
             backgroundColor: "rgba(0,0,0,0.7)",
@@ -331,7 +331,7 @@ function NOSSR() {
       >
         <div
           style={{ animation: "dropTop .30s linear" }}
-          className="rounded-md shadow-md p-5 text-black flex flex-col justify-center items-center gap-2 w-[40rem] h-[40rem]"
+          className="rounded-md shadow-md p-5 text-black flex flex-col justify-center items-center gap-2 w-full max-w-[40rem] h-[40rem]"
         >
           <div
             id="authentication-modal"

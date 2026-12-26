@@ -165,7 +165,7 @@ const Page = () => {
               <div
                 className={`${
                   BenarSemua === "benar" ? "opacity-0" : "opacity-100"
-                } -top-[80px] flex flex-col justify-center items-center ml-[27.3rem] mt-10`}
+                } -top-[80px] flex flex-col justify-center items-center mx-auto mt-10`}
               >
                 <div
                   onDrop={(e) => handleDrop(e, "soal2")}
@@ -227,7 +227,7 @@ const Page = () => {
             {/* kolom angka */}
             <div className="flex ml-2 w-fit mt-8">
               <div
-                className="rounded-md w-[50.5rem] grid grid-cols-3 gap-4 p-5 justify-items-center text-center bg-indigo-300"
+                className="rounded-md w-full max-w-[50.5rem] grid grid-cols-3 gap-4 p-5 justify-items-center text-center bg-indigo-300"
                 onDrop={(e) => handleDrop(e, "numbers")}
                 onDragOver={handleDragOver}
               >

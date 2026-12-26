@@ -63,29 +63,29 @@ export default function Quiz() {
   };
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
-      <div className="p-4 bg-white shadow rounded">
+    <div className="min-h-[calc(100vh-5rem)] w-full flex flex-col items-center justify-start bg-slate-50 px-3 py-8 sm:px-6">
+      <div className="w-full max-w-6xl p-4 sm:p-6 bg-white border border-blue-100 shadow-lg rounded-2xl">
         <div
           onDrop={(e) => handleDrop(e, "numbers")}
           onDragOver={handleDragOver}
-          className="grid grid-cols-3 gap-4 mb-4 p-4 bg-indigo-200 rounded w-[40rem] h-[12rem]"
+          className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 mb-4 p-4 bg-blue-50 border border-blue-100 rounded-xl w-full min-h-32"
         >
           {numbers.map((number, index) => (
             <div
               key={index}
               draggable
               onDragStart={(e) => handleDragStart(e, number, "numbers")}
-              className="p-2 bg-blue-500 rounded cursor-pointer text-center w-[12rem] h-[2.5rem]"
+              className="p-3 bg-blue-700 text-white rounded-xl cursor-grab active:cursor-grabbing text-center w-full min-h-11 flex items-center justify-center shadow-sm"
             >
               {number}
             </div>
           ))}
         </div>
-        <div className="flex mb-4 gap-2">
+        <div className="grid grid-cols-1 md:grid-cols-2 mb-4 gap-3">
           <div
             onDrop={(e) => handleDrop(e, "negative")}
             onDragOver={handleDragOver}
-            className="p-4 bg-gray-800 rounded h-[10rem] w-[20rem]"
+            className="p-4 bg-blue-50 border-2 border-dashed border-blue-300 text-blue-950 rounded-xl min-h-36 w-full"
           >
             Taruh Bilangan Negatif Disini
             <div className="flex flex-wrap gap-2">
@@ -104,7 +104,7 @@ export default function Quiz() {
           <div
             onDrop={(e) => handleDrop(e, "positive")}
             onDragOver={handleDragOver}
-            className="p-4 bg-red-500 rounded h-[10rem] w-[20rem]"
+            className="p-4 bg-sky-50 border-2 border-dashed border-sky-300 text-blue-950 rounded-xl min-h-36 w-full"
           >
             Taruh Bilangan Positif Disini
             <div className="flex flex-wrap gap-2">

@@ -1,7 +1,9 @@
 "use client";
 import Bilcon from "../../asset/Bilcon.svg";
+import AuthIllustration from "./AuthIllustration";
 import Image from "next/image";
 import { useState } from "react";
+import { FaBookOpen, FaEye, FaEyeSlash } from "react-icons/fa";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Input } from "@material-tailwind/react";
@@ -88,21 +90,26 @@ const SignUp = () => {
   };
 
   return (
-    <div className="h-screen flex justify-center items-center text-black dark:text-white ">
-      <div className=" bg-white w-[60vh] h-fit shadow-md border border-gray-500 rounded-lg max-w-sm p-4 sm:p-6 lg:p-8 dark:bg-gray-800 dark:border-gray-700">
-        <form className="flex flex-col gap-3" onSubmit={handleSubmit(onSubmit)}>
-          <h2 className="dark:text-white text-center text-2xl font-bold leading-9 tracking-tight">
-            <div className="w-10 h-5 m-1 flex justify-center items-center mx-auto ">
-              <Image
-                src={Bilcon}
-                alt="Bilcon"
-                className="mx-auto h-10 w-auto"
-              />
-            </div>
-            <span className="text-black dark:text-white">Registrasi Guru</span>
-            <br />
-            <span className="text-teal-500">BILANGAN BULAT</span>
-          </h2>
+    <main className="auth-register-shell text-black dark:text-white">
+      <section className="auth-register-intro">
+        <div className="auth-brand-lockup">
+          <FaBookOpen className="auth-brand-logo auth-brand-book" aria-hidden="true" />
+          <span>Nextskripsi v2</span>
+        </div>
+        <div className="auth-intro-copy">
+          <h1>Belajar Matematika <span>Lebih Mudah</span></h1>
+          <p>Bergabunglah sebagai guru untuk membantu proses pembelajaran yang lebih baik.</p>
+        </div>
+        <div className="auth-math-art" aria-hidden="true">
+          <span className="auth-math-symbol auth-symbol-plus">＋</span><span className="auth-math-symbol auth-symbol-times">×</span><span className="auth-math-symbol auth-symbol-divide">÷</span>
+          <AuthIllustration />
+        </div>
+        <p className="auth-intro-caption">Platform Pembelajaran Matematika Interaktif untuk Siswa SMP</p>
+      </section>
+      <section className="auth-register-card">
+        <div className="auth-mobile-brand"><Image src={Bilcon} alt="Logo Nextskripsi" className="auth-mobile-brand-logo" /><span>BILANGAN BULAT</span></div>
+        <form className="auth-form-stack" onSubmit={handleSubmit(onSubmit)}>
+          <h2 className="auth-form-heading">Daftar Akun Guru<span>Buat akun untuk mengajar di Nextskripsi v2</span></h2>
           <div>
             <label
               htmlFor="fullname"
@@ -216,7 +223,7 @@ const SignUp = () => {
             >
               Password
             </label>
-            <div className="flex justify-between items-center">
+            <div className="auth-password-field">
               <Controller
                 name="password"
                 control={control}
@@ -229,7 +236,7 @@ const SignUp = () => {
                 }}
                 render={({ field }) => (
                   <Input
-                    className="flex-1"
+                    className="w-full pr-12"
                     crossOrigin={undefined}
                     placeholder="Password"
                     type={showPassword ? "text" : "password"}
@@ -241,10 +248,11 @@ const SignUp = () => {
               />
 
               <button
-                onClick={() => setShowPassword(!showPassword)} //setShowPassword)}
-                className="ml-2 p-2 w-fit h-fit flex justify-center items-center rounded-lg bg-gray-100 border-2 border-gray-500 text-center text-sm text-black font-mono cursor-pointer"
+                type="button"
+                onClick={() => setShowPassword(!showPassword)}
+                aria-label={showPassword ? "Sembunyikan password" : "Tampilkan password"} aria-pressed={showPassword} className="auth-password-toggle"
               >
-                {showPassword ? "hide" : "show"}
+                {showPassword ? <FaEye aria-hidden="true" /> : <FaEyeSlash aria-hidden="true" />}
               </button>
             </div>
             {errors?.password?.message && (
@@ -260,7 +268,7 @@ const SignUp = () => {
             >
               Konfirmasi Password
             </label>
-            <div className="flex justify-between items-center">
+            <div className="auth-password-field">
               <Controller
                 name="confirmPassword"
                 control={control}
@@ -283,10 +291,13 @@ const SignUp = () => {
               />
 
               <button
-                onClick={() => setShowConfirmPassword(!showConfirmPassword)} //setShowConfirmPassword)}
-                className="ml-2 p-2 w-fit h-fit flex justify-center items-center rounded-lg bg-gray-100 border-2 border-gray-500 text-center text-sm text-black font-mono cursor-pointer"
+                type="button"
+                onClick={() => setShowConfirmPassword((current) => !current)}
+                aria-label={showConfirmPassword ? "Sembunyikan konfirmasi password" : "Tampilkan konfirmasi password"}
+                aria-pressed={showConfirmPassword}
+                className="auth-password-toggle"
               >
-                {showConfirmPassword ? "hide" : "show"}
+                {showConfirmPassword ? <FaEye aria-hidden="true" /> : <FaEyeSlash aria-hidden="true" />}
               </button>
             </div>
             {errors?.confirmPassword?.message && (
@@ -337,7 +348,7 @@ const SignUp = () => {
           >
             {isLoading ? "Loading..." : "Daftar"}
           </button>
-          <div className="text-center text-sm font-medium text-gray-500 dark:text-gray-300">
+          <div className="auth-form-footnote">
             Sudah punya akun?
             <Link
               href="/signin_guru"
@@ -347,8 +358,8 @@ const SignUp = () => {
             </Link>
           </div>
         </form>
-      </div>
-    </div>
+      </section>
+    </main>
   );
 };
 

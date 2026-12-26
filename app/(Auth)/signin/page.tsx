@@ -1,5 +1,6 @@
 "use client";
 import Bilcon from "../../asset/Bilcon.svg";
+import AuthIllustration from "./AuthIllustration";
 import Image from "next/image";
 import { useState } from "react";
 import Link from "next/link";
@@ -11,7 +12,6 @@ import { useForm, Controller } from "react-hook-form";
 import { collection, getDocs, query, where } from "firebase/firestore";
 import { firestore } from "@/app/lib/firebase/init";
 import * as Icon from "react-icons/fa";
-import GHome from "../../asset/home.png";
 
 const SignIn = ({ searchParams }: any) => {
   const { push } = useRouter();
@@ -88,60 +88,28 @@ const SignIn = ({ searchParams }: any) => {
   };
 
   return (
-    <div className="bg-teal-500 h-[35rem] w-[60rem] mt-[5rem] rounded-md p-2 flex flex-row gap-5 items-center justify-center text-white mx-auto">
+    <main className="auth-signin-shell">
       {/* pengenalan aplikasi */}
-      <div className="bg-blue-700 h-fit p-6 rounded-md flex flex-col gap-2 justify-center items-center w-1/2">
-        <div className="text-white">
-          <h1 className="bg-white p-2 rounded-md text-teal-500 flex justify-start text-left text-2xl font-bold md:w-[412px] w-auto">
-            BILANGAN BULAT KELAS VII SMP
-          </h1>
-          <p className="font-medium flex text-justify md:w-[400px] w-[380px] my-2">
-            Pembelajaran online untuk Kelas VII SMP. Media pembelajaran yang
-            membuat proses belajar menjadi menyenangkan dan menarik bagi siswa
-            dalam mempelajari Bilangan Bulat.
-          </p>
-          <ul className="flex justify-start items-center gap-2 w-[420px]">
-            <li className="flex justify-start items-center">
-              <Icon.FaCheckCircle />
-              Daring
-            </li>
-            <li className="flex justify-start items-center text-base">
-              <Icon.FaCheckCircle />
-              Kapan pun
-            </li>
-            <li className="flex justify-start items-center">
-              <Icon.FaCheckCircle />
-              Di mana pun
-            </li>
-            <li className="flex justify-start items-center">
-              <Icon.FaCheckCircle />
-              Tanpa batas
-            </li>
-          </ul>
+      <section className="auth-signin-intro">
+        <div className="auth-brand-lockup">
+          <Icon.FaBookOpen className="auth-brand-logo auth-brand-book" aria-hidden="true" />
+          <span>Nextskripsi v2</span>
         </div>
-        {/* Image Home */}
-        <div className="md:flex hidden w-[32rem] rounded-3xl mx-7">
-          <div className="mx-auto">
-            <Image src={GHome} alt="gambar home" width={350} />
-          </div>
+        <div className="auth-intro-copy">
+          <h1>Belajar Matematika <span>Lebih Mudah</span></h1>
+          <p>Tingkatkan pemahamanmu tentang Bilangan Bulat dengan cara yang interaktif dan menyenangkan.</p>
         </div>
-      </div>
+        <div className="auth-math-art" aria-hidden="true">
+          <span className="auth-math-symbol auth-symbol-plus">＋</span><span className="auth-math-symbol auth-symbol-times">×</span><span className="auth-math-symbol auth-symbol-divide">÷</span>
+          <AuthIllustration />
+        </div>
+      </section>
       {/* input login */}
-      <div className="h-screen w-auto flex justify-center items-center flex-col">
-        <div className="bg-white w-[60vh] shadow-md border border-gray-500 rounded-lg max-w-sm p-4 sm:p-6 lg:p-8 dark:bg-gray-800 dark:border-gray-700">
-          <form className="space-y-6" onSubmit={handleSubmit(onSubmit)}>
-            <h2 className="dark:text-white mb-5 text-center text-2xl font-bold leading-9 tracking-tight">
-              <div className="w-10 h-10 flex justify-center items-center mx-auto ">
-                <Image
-                  src={Bilcon}
-                  alt="Bilcon"
-                  className="mx-auto h-10 w-auto"
-                />
-              </div>
-              <span className="text-black dark:text-white">Login Siswa </span>{" "}
-              <br />
-              <span className="text-teal-500">BILANGAN BULAT</span>
-            </h2>
+      <section className="auth-signin-form-panel">
+        <div className="auth-signin-form-card">
+          <div className="auth-mobile-brand"><Image src={Bilcon} alt="Logo Nextskripsi" className="auth-mobile-brand-logo" /><span>BILANGAN BULAT</span></div>
+          <form className="auth-form-stack" onSubmit={handleSubmit(onSubmit)}>
+            <h2 className="auth-form-heading">Selamat Datang, Siswa!<span>Masuk untuk melanjutkan belajar</span></h2>
             <div className="text-sm font-medium text-gray-900 block mb-2 dark:text-gray-300">
               <label htmlFor="nisn">NISN</label>
               <div className="text-black dark:text-white">
@@ -175,7 +143,7 @@ const SignIn = ({ searchParams }: any) => {
             </div>
             <div className="text-sm font-medium text-gray-900 block mb-2 dark:text-gray-300">
               <label htmlFor="password">Password</label>
-              <div className="flex justify-between items-center">
+              <div className="auth-password-field">
                 <Controller
                   name="password"
                   control={control}
@@ -188,7 +156,7 @@ const SignIn = ({ searchParams }: any) => {
                   }}
                   render={({ field }) => (
                     <Input
-                      className="flex-1"
+                      className="w-full pr-12"
                       crossOrigin={undefined}
                       placeholder="Password"
                       type={showPassword ? "text" : "password"}
@@ -200,10 +168,17 @@ const SignIn = ({ searchParams }: any) => {
                 />
 
                 <button
-                  onClick={() => setShowPassword(!showPassword)} //setShowPassword)}
-                  className="ml-2 p-2 w-fit h-fit flex justify-center items-center rounded-lg bg-gray-100 border-2 border-gray-500 text-center text-sm text-black font-mono cursor-pointer"
+                  type="button"
+                  onClick={() => setShowPassword((current) => !current)}
+                  aria-label={showPassword ? "Sembunyikan password" : "Tampilkan password"}
+                  aria-pressed={showPassword}
+                  className="absolute right-3 top-1/2 z-10 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-lg text-gray-500 transition-colors hover:bg-blue-gray-50 hover:text-blue-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
                 >
-                  {showPassword ? "hide" : "show"}
+                  {showPassword ? (
+                    <Icon.FaEye className="h-5 w-5" aria-hidden="true" />
+                  ) : (
+                    <Icon.FaEyeSlash className="h-5 w-5" aria-hidden="true" />
+                  )}
                 </button>
               </div>
               {errors?.password?.message && (
@@ -212,21 +187,17 @@ const SignIn = ({ searchParams }: any) => {
                 </div>
               )}
             </div>
-            <div className="flex flex-col gap-5 justify-center items-center">
+            <div className="auth-form-actions">
               <button
                 disabled={isLoading}
                 type="submit"
-                className="w-[20rem] text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+                className="auth-primary-button"
               >
                 {isLoading ? "Loading..." : "Masuk"}
               </button>
-              <Link href="/signin_guru">
-                <button className="w-[20rem] text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
-                  Masuk Sebagai Guru
-                </button>
-              </Link>
+              <Link href="/signin_guru" className="auth-secondary-button">Masuk Sebagai Guru</Link>
             </div>
-            <div className="flex justify-center items-center text-sm font-medium text-gray-500 dark:text-gray-300">
+            <div className="auth-form-footnote">
               Belum punya akun?
               <Link
                 href="signup"
@@ -237,8 +208,8 @@ const SignIn = ({ searchParams }: any) => {
             </div>
           </form>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
   );
 };
 

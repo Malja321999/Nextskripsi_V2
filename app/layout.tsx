@@ -25,7 +25,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="id" suppressHydrationWarning>
       <head>
         <title>BILBUL</title>
         <meta
@@ -36,7 +36,7 @@ export default function RootLayout({
         <link rel="icon" href="/Bilcon.png" />
       </head>
       <body
-        className={`${ubuntu.className} bg-[url('./asset/BgAll.jpg')] text-white h-screen w-screen`}
+        className={`${ubuntu.className} min-h-screen w-full bg-[#edf4ff] text-slate-800`}
       >
         <AppWrapper>
           <UsetateNavbar />

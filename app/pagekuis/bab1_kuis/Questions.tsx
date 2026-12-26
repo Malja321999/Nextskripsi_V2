@@ -167,22 +167,22 @@ const Questions = () => {
   }
 
   return (
-    <div className="flex justify-center items-center h-screen w-screen">
+    <div className="min-h-[calc(100svh-2rem)] w-full px-3 py-5 sm:px-6">
       {currentQuestion < TotalQuestion ? (
         <div>
           {!allQuestionsAnswered() && index === TotalQuestion - 1 ? (
-            <div className="mb-2 text-5xl w-full bg-rose-500 rounded-md shadow-md cursor-pointer text-center font-bold p-2 flex justify-center items-center text-white">
+            <div className="mb-3 flex w-full items-center justify-center rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-center text-sm font-bold text-rose-700">
               Belum Semua Soal Terjawab
             </div>
           ) : (
             <div></div>
           )}
-          <div className="flex justify-between items-center w-[82rem]">
-            <div className="bg-teal-500 w-[60rem] h-fit  rounded-md p-5 shadow-md text-5xl flex flex-col justify-center items-center">
-              <h1 className="font-bold bg-sky-700 rounded-md border-4 border-white  text-center p-5 w-full">
+          <div className="mx-auto grid w-full max-w-6xl items-start gap-4 xl:grid-cols-[minmax(0,1fr)_260px]">
+            <div className="w-full min-w-0 rounded-3xl border border-blue-100 bg-white p-4 shadow-xl shadow-blue-950/5 sm:p-6">
+              <h1 className="w-full rounded-xl bg-gradient-to-r from-[#0b347f] to-[#1768df] px-4 py-4 text-center text-lg font-extrabold text-white sm:text-xl">
                 Soal {index + 1}
               </h1>
-              <div className="w-full bg-white rounded-md border-4 border-sky-400 p-10 mt-1 text-sky-500">
+              <div className="mt-3 w-full rounded-2xl border border-blue-100 bg-[#f8fbff] p-4 text-[#17366f] sm:p-6">
                 <QuizCard
                   UbahcurrentQuestionsNext={UbahcurrentQuestionsNext}
                   UbahcurrentQuestionsPrev={UbahcurrentQuestionsPrev}

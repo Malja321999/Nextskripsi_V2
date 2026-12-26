@@ -350,3 +350,60 @@ body {
  .auth-layout:has(.auth-signin-shell) { padding:8px; }
  .auth-signin-form-panel { padding:22px 14px; }
 }
+
+
+/* Shared registration layout for student and teacher sign-up pages. */
+.auth-register-shell {
+  box-sizing:border-box; width:100%; min-height:100svh; padding:clamp(14px,3vw,36px);
+  display:flex; align-items:flex-start; justify-content:center;
+  background:linear-gradient(145deg,#edf5ff 0%,#f8fbff 55%,#e8f1ff 100%);
+}
+.auth-register-card {
+  box-sizing:border-box; width:min(100%,560px); margin:auto; padding:clamp(20px,4vw,36px);
+  border:1px solid #d6e4fa; border-radius:24px; background:#fff; color:#17366f;
+  box-shadow:0 24px 70px -42px rgba(20,65,140,.48);
+}
+.auth-register-card form { width:100%; display:flex; flex-direction:column; gap:14px; }
+.auth-register-card form h2 {
+  margin:0 0 8px!important; color:#102d68!important;
+  font-size:clamp(21px,2.5vw,28px)!important; line-height:1.3!important;
+}
+.auth-register-card form h2 .text-blue-600 { color:#1769d2!important; }
+.auth-register-card form label {
+  display:block; margin:0 0 6px; color:#244477!important; font-size:13px; font-weight:650;
+}
+.auth-register-card form input {
+  box-sizing:border-box; width:100%; min-width:0; min-height:46px;
+  border:1px solid #cbdaf3!important; border-radius:11px!important;
+  color:#17366f!important; background:#fff!important;
+}
+.auth-register-card form > div,
+.auth-register-card form > div > div { min-width:0; width:100%; }
+.auth-register-card form [class*="flex justify-between"] { display:flex; align-items:center; gap:8px; min-width:0; }
+.auth-register-card form [class*="flex justify-between"] > *:first-child { flex:1 1 auto; min-width:0; }
+.auth-register-card form button[type="submit"] {
+  width:100%; min-height:48px; margin-top:4px; border:0; border-radius:12px;
+  background:linear-gradient(90deg,#145bd0,#2678ec); color:#fff; font-weight:700;
+  box-shadow:0 8px 18px rgba(24,91,205,.18);
+}
+.auth-register-card form button[type="submit"]:disabled { opacity:.65; cursor:wait; }
+.auth-register-card form a { color:#145bd0!important; font-weight:700; }
+.auth-register-card .auth-password-toggle { font-size:12px; }
+@media(max-width:600px) {
+ .auth-register-shell { min-height:100svh; padding:12px; align-items:flex-start; }
+ .auth-register-card { width:100%; max-width:480px; margin:0 auto; padding:22px 18px; border-radius:20px; }
+ .auth-register-card form { gap:12px; }
+ .auth-register-card form input { min-height:44px; font-size:16px!important; }
+}
+@media(max-width:360px) {
+ .auth-register-shell { padding:8px; }
+ .auth-register-card { padding:18px 14px; }
+ .auth-password-toggle { padding:0 9px; min-height:42px; }
+}
+
+/* Keep both login routes on the same shared responsive grid. */
+.auth-signin-form-card form button[type="submit"] { min-height:48px; }
+.auth-signin-form-card form input { font-size:16px!important; }
+@media(max-width:760px) {
+ .auth-signin-shell { max-width:520px; }
+}

@@ -297,10 +297,12 @@ const SignUp = () => {
 
               <button
                 type="button"
-                onClick={() => setShowConfirmPassword(!showConfirmPassword)}
-                className="ml-2 p-2 w-fit h-fit flex justify-center items-center rounded-lg bg-gray-100 border-2 border-gray-500 text-center text-sm text-black font-mono cursor-pointer"
+                onClick={() => setShowConfirmPassword((current) => !current)}
+                aria-label={showConfirmPassword ? "Sembunyikan konfirmasi password" : "Tampilkan konfirmasi password"}
+                aria-pressed={showConfirmPassword}
+                className="auth-password-toggle"
               >
-                {showConfirmPassword ? "hide" : "show"}
+                {showConfirmPassword ? <FaEye aria-hidden="true" /> : <FaEyeSlash aria-hidden="true" />}
               </button>
             </div>
             {errors?.confirmPassword?.message && (

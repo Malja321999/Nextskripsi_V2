@@ -286,3 +286,21 @@ body {
   .dashboard-page > div { height: auto !important; min-height: 0 !important; }
   .dashboard-page table { display: block; max-width: 100%; overflow-x: auto; }
 }
+
+
+/* Curriculum, profile and utility pages */
+.cpl-page > div {
+  box-sizing: border-box;
+  width: min(100%, 1180px) !important;
+  max-width: 100% !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  margin: 24px auto !important;
+  height: auto !important;
+  min-height: 0 !important;
+  color: #17366f;
+}
+.cpl-page table { width: 100%; font-size: clamp(14px, 1.4vw, 18px); }
+.cpl-page th { background: #164eaa !important; color: #fff; padding: 14px; }
+.cpl-page td { background: #f4f8ff !important; color: #17366f; padding: 18px; }

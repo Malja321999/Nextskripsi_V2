@@ -99,9 +99,9 @@ const Page = () => {
     e.preventDefault();
   };
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
-      <div className="p-4 bg-white shadow rounded">
-        <div className="p-5 gap-5 flex flex-row bg-indigo-200 text-5xl">
+    <div className="min-h-[calc(100vh-5rem)] w-full flex flex-col items-center justify-start bg-slate-50 px-3 py-8 sm:px-6">
+      <div className="w-full max-w-6xl p-4 sm:p-6 bg-white border border-blue-100 shadow-lg rounded-2xl">
+        <div className="p-3 sm:p-5 gap-3 sm:gap-5 grid grid-cols-1 md:grid-cols-3 bg-blue-50 rounded-2xl text-lg sm:text-2xl">
           <div className="flex flex-col gap-2 justify-items-center text-center">
             <div className="bg-red-500 p-5 rounded-md text-[30px]">
               8 x (-9)
@@ -224,14 +224,14 @@ const Page = () => {
           <div
             onDrop={(e) => handleDrop(e, "numbers")}
             onDragOver={handleDragOver}
-            className="grid grid-cols-3 gap-4 p-5 justify-items-center text-center bg-indigo-300 rounded-md w-[20rem] h-[23.9rem]"
+            className="grid grid-cols-3 sm:grid-cols-4 gap-3 p-4 justify-items-center text-center bg-blue-50 border border-blue-100 rounded-xl w-full min-h-56"
           >
             {numbers.map((number, index) => (
               <div
                 key={index}
                 draggable
                 onDragStart={(e) => handleDragStart(e, number, "numbers")}
-                className="p-2 bg-blue-500 rounded cursor-pointer flex justify-center items-center text-center w-[4rem] h-[4rem] text-2xl"
+                className="p-2 bg-blue-700 text-white rounded-xl cursor-grab flex justify-center items-center text-center w-full min-h-14 text-lg shadow-sm"
               >
                 {number}
               </div>
@@ -241,7 +241,7 @@ const Page = () => {
           <div className="flex flex-col gap-2">
             <button
               onClick={checkAnswer}
-              className="bg-purple-600 rounded-md border-2 border-white px-5 py-1 h-[11.7rem] w-60"
+              className="bg-blue-700 hover:bg-blue-800 text-white rounded-xl border border-blue-800 px-5 py-3 min-h-14 w-full font-bold transition-colors"
             >
               Cek Jawaban
             </button>

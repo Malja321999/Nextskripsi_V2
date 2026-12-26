@@ -91,57 +91,24 @@ const SignIn = ({ searchParams }: any) => {
     <main className="auth-signin-shell">
       {/* pengenalan aplikasi */}
       <section className="auth-signin-intro">
-        <div className="text-white">
-          <h1 className="bg-white p-2 rounded-md text-teal-500 flex justify-start text-left text-2xl font-bold md:w-[412px] w-auto">
-            BILANGAN BULAT KELAS VII SMP
-          </h1>
-          <p className="font-medium flex text-justify md:w-[400px] w-[380px] my-2">
-            Pembelajaran online untuk Kelas VII SMP. Media pembelajaran yang
-            membuat proses belajar menjadi menyenangkan dan menarik bagi siswa
-            dalam mempelajari Bilangan Bulat.
-          </p>
-          <ul className="flex justify-start items-center gap-2 w-[420px]">
-            <li className="flex justify-start items-center">
-              <Icon.FaCheckCircle />
-              Daring
-            </li>
-            <li className="flex justify-start items-center text-base">
-              <Icon.FaCheckCircle />
-              Kapan pun
-            </li>
-            <li className="flex justify-start items-center">
-              <Icon.FaCheckCircle />
-              Di mana pun
-            </li>
-            <li className="flex justify-start items-center">
-              <Icon.FaCheckCircle />
-              Tanpa batas
-            </li>
-          </ul>
+        <div className="auth-brand-lockup">
+          <Image src={Bilcon} alt="Logo Nextskripsi" className="auth-brand-logo" />
+          <span>Nextskripsi v2</span>
         </div>
-        {/* Image Home */}
-        <div className="auth-signin-illustration">
-          <div className="mx-auto">
-            <Image src={GHome} alt="gambar home" width={350} />
-          </div>
+        <div className="auth-intro-copy">
+          <h1>Belajar Matematika <span>Lebih Mudah</span></h1>
+          <p>Kelola pembelajaran dengan lebih efektif dan efisien bersama Nextskripsi v2.</p>
+        </div>
+        <div className="auth-math-art" aria-hidden="true">
+          <span>＋</span><span>×</span><span>÷</span><span>−</span>
+          <div className="auth-illustration-frame"><Image src={GHome} alt="" width={350} /></div>
         </div>
       </section>
       {/* input login */}
       <section className="auth-signin-form-panel">
         <div className="auth-signin-form-card">
-          <form className="space-y-6" onSubmit={handleSubmit(onSubmit)}>
-            <h2 className="dark:text-white mb-5 text-center text-2xl font-bold leading-9 tracking-tight">
-              <div className="w-10 h-10 flex justify-center items-center mx-auto ">
-                <Image
-                  src={Bilcon}
-                  alt="Bilcon"
-                  className="mx-auto h-10 w-auto"
-                />
-              </div>
-              <span className="text-black dark:text-white">Login Guru </span>{" "}
-              <br />
-              <span className="text-blue-600">BILANGAN BULAT</span>
-            </h2>
+          <form className="auth-form-stack" onSubmit={handleSubmit(onSubmit)}>
+            <h2 className="auth-form-heading">Selamat Datang, Guru!<span>Masuk untuk mengelola pembelajaran</span></h2>
             <div className="text-sm font-medium text-gray-900 block mb-2 dark:text-gray-300">
               <label htmlFor="nisn">NIP</label>
               <div>
@@ -219,7 +186,7 @@ const SignIn = ({ searchParams }: any) => {
                 </div>
               )}
             </div>
-            <div className="flex flex-col gap-5 justify-center items-center">
+            <div className="auth-form-actions">
               <button
                 disabled={isLoading}
                 type="submit"
@@ -240,7 +207,7 @@ const SignIn = ({ searchParams }: any) => {
                 Login with Google
               </span>
             </button> */}
-            <div className="flex justify-center items-center text-sm font-medium text-gray-500 dark:text-gray-300">
+            <div className="auth-form-footnote">
               Belum punya akun?
               <Link
                 href="signup_guru"

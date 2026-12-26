@@ -34,7 +34,7 @@ const QuizCard = ({
               className="h-5 w-5 shrink-0 accent-blue-700"
               type="radio"
               id={`${index}-${optionIndex}`}
-              name={`input-${optionIndex}`}
+              name={`question-${index}`}
               value={option}
               checked={userAnswers[index] === option}
               onChange={() =>
@@ -64,11 +64,9 @@ const QuizCard = ({
         {index < TotalQuestion - 1 ? (
           <button
             onClick={() => UbahcurrentQuestionsNext()}
-            className="bg-sky-700 rounded-md shadow-md cursor-pointer text-center font-bold w-fit p-2 flex justify-center items-center"
+            className="inline-flex min-h-11 items-center justify-center gap-1 rounded-full bg-blue-700 px-5 py-2 text-sm font-bold text-white shadow-sm transition hover:bg-blue-800"
           >
-            <div className=" relative">
-              <>Selanjutnya <MdNavigateNext size={20} /></>
-            </div>
+            <span className="inline-flex items-center gap-1">Selanjutnya <MdNavigateNext size={20} /></span>
           </button>
         ) : (
           <div></div>

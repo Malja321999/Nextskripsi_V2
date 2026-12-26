@@ -35,7 +35,7 @@ const Page = () => {
         <div
           className={`${
             Collapse ? "w-[15rem]" : "w-[5rem]"
-          } transition-all duration-300 transform shadow-lg peer-checked:translate-x-0 bg-indigo-600 p-5 rounded-md h-screen flex justify-left items-start mt-[4.5rem]
+          } transition-all duration-300 transform shadow-lg peer-checked:translate-x-0 bg-blue-950 text-white p-3 sm:p-4 rounded-2xl min-h-[calc(100vh-6rem)] flex justify-start items-start mt-2 shadow-lg
           `}
         >
           <div>
@@ -121,12 +121,12 @@ const Page = () => {
         </div>
       </div>
       {/* Content Menu */}
-      <div className="text-black mt-[6.5rem] flex justify-center items-start bg-gradient-to-r from-purple-500 to-pink-500 shadow-md w-[88rem] h-[38.5rem] p-5 rounded-md">
+      <div className="text-slate-800 mt-2 flex-1 min-w-0 flex justify-start items-start bg-white border border-slate-200 shadow-sm w-full min-h-[34rem] p-4 sm:p-6 rounded-2xl">
         {/* Data Siswa */}
         <div>
           <div className="flex flex-col justify-center items-center">
             <div className="flex flex-col justify-center items-start">
-              <div className="text-md font-bold text-center bg-teal-400 p-5 w-fit flex justify-start items-start rounded-md">
+              <div className="text-lg font-bold text-center bg-blue-50 text-blue-950 border border-blue-100 p-4 w-fit rounded-xl flex justify-start items-start">
                 Data Siswa
               </div>
             </div>

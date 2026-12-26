@@ -175,7 +175,7 @@ const SignIn = ({ searchParams }: any) => {
             </div>
             <div className="text-sm font-medium text-gray-900 block mb-2 dark:text-gray-300">
               <label htmlFor="password">Password</label>
-              <div className="flex justify-between items-center">
+              <div className="relative">
                 <Controller
                   name="password"
                   control={control}
@@ -188,7 +188,7 @@ const SignIn = ({ searchParams }: any) => {
                   }}
                   render={({ field }) => (
                     <Input
-                      className="flex-1"
+                      className="w-full pr-12"
                       crossOrigin={undefined}
                       placeholder="Password"
                       type={showPassword ? "text" : "password"}

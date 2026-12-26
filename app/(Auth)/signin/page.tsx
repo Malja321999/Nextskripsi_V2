@@ -175,7 +175,7 @@ const SignIn = ({ searchParams }: any) => {
             </div>
             <div className="text-sm font-medium text-gray-900 block mb-2 dark:text-gray-300">
               <label htmlFor="password">Password</label>
-              <div className="flex justify-between items-center">
+              <div className="relative">
                 <Controller
                   name="password"
                   control={control}
@@ -188,7 +188,7 @@ const SignIn = ({ searchParams }: any) => {
                   }}
                   render={({ field }) => (
                     <Input
-                      className="flex-1"
+                      className="w-full pr-12"
                       crossOrigin={undefined}
                       placeholder="Password"
                       type={showPassword ? "text" : "password"}
@@ -201,10 +201,16 @@ const SignIn = ({ searchParams }: any) => {
 
                 <button
                   type="button"
-                  onClick={() => setShowPassword(!showPassword)} //setShowPassword)}
-                  className="auth-password-toggle"
+                  onClick={() => setShowPassword((current) => !current)}
+                  aria-label={showPassword ? "Sembunyikan password" : "Tampilkan password"}
+                  aria-pressed={showPassword}
+                  className="absolute right-3 top-1/2 z-10 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-lg text-gray-500 transition-colors hover:bg-blue-gray-50 hover:text-blue-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
                 >
-                  {showPassword ? "hide" : "show"}
+                  {showPassword ? (
+                    <Icon.FaEyeSlash className="h-5 w-5" aria-hidden="true" />
+                  ) : (
+                    <Icon.FaEye className="h-5 w-5" aria-hidden="true" />
+                  )}
                 </button>
               </div>
               {errors?.password?.message && (

@@ -114,3 +114,107 @@ body {
   outline: 3px solid rgb(21 149 165 / 55%);
   outline-offset: 3px;
 }
+
+
+/* Nextskripsi v2 — consistent authentication screens */
+.auth-layout {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: clamp(16px, 3vw, 40px);
+  color: #102d68;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(92, 157, 255, .20), transparent 30rem),
+    radial-gradient(circle at 90% 90%, rgba(43, 120, 237, .14), transparent 28rem),
+    #edf4ff;
+}
+.auth-layout > div:has(> div.bg-teal-500) {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, .92fr) !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+  width: min(100%, 1040px) !important;
+  height: auto !important;
+  min-height: 560px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden;
+  border: 1px solid #c9dcff;
+  border-radius: 26px;
+  background: #fff !important;
+  color: #102d68 !important;
+  box-shadow: 0 28px 80px -42px rgba(20, 65, 140, .55);
+}
+.auth-layout > div:has(> div.bg-teal-500) > div:first-child {
+  width: auto !important;
+  min-height: 100%;
+  padding: clamp(28px, 4vw, 56px) !important;
+  border-radius: 0 !important;
+  background: linear-gradient(145deg, #092d78 0%, #0755bd 68%, #1b7ce2 100%) !important;
+  color: white !important;
+  justify-content: center;
+  align-items: flex-start !important;
+}
+.auth-layout > div:has(> div.bg-teal-500) > div:first-child h1 {
+  width: auto !important;
+  background: transparent !important;
+  color: white !important;
+  font-size: clamp(26px, 3vw, 38px) !important;
+  line-height: 1.15;
+}
+.auth-layout > div:has(> div.bg-teal-500) > div:first-child p,
+.auth-layout > div:has(> div.bg-teal-500) > div:first-child ul { width: auto !important; }
+.auth-layout > div:has(> div.bg-teal-500) > div:last-child {
+  width: auto !important;
+  height: auto !important;
+  min-height: 100%;
+  padding: clamp(22px, 4vw, 48px);
+  background: #fff;
+}
+.auth-layout > div:has(> div.bg-teal-500) > div:last-child > div {
+  width: 100% !important;
+  max-width: 430px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.auth-layout > div:not(:has(> div.bg-teal-500)) {
+  width: min(100%, 520px);
+  margin: 0 !important;
+  padding: 34px !important;
+  border: 1px solid #c9dcff !important;
+  border-radius: 24px !important;
+  background: #fff !important;
+  box-shadow: 0 28px 80px -42px rgba(20, 65, 140, .5) !important;
+}
+.auth-layout form h2 { color: #102d68 !important; }
+.auth-layout form h2 span:last-child { color: #1769d2 !important; }
+.auth-layout form label { color: #244477 !important; font-weight: 650; }
+.auth-layout form input {
+  min-height: 44px;
+  border-color: #cbdaf3 !important;
+  border-radius: 11px !important;
+  color: #17366f !important;
+}
+.auth-layout form button[type="submit"] {
+  min-height: 48px;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: linear-gradient(90deg, #145bd0, #2678ec) !important;
+  color: white !important;
+  font-weight: 750 !important;
+  box-shadow: 0 8px 18px rgba(24, 91, 205, .2);
+}
+.auth-layout form a { color: #145bd0 !important; font-weight: 700; }
+@media (max-width: 760px) {
+  .auth-layout { padding: 14px; }
+  .auth-layout > div:has(> div.bg-teal-500) {
+    grid-template-columns: 1fr !important;
+    min-height: 0 !important;
+  }
+  .auth-layout > div:has(> div.bg-teal-500) > div:first-child { display: none !important; }
+  .auth-layout > div:has(> div.bg-teal-500) > div:last-child { padding: 28px 20px; }
+  .auth-layout > div:not(:has(> div.bg-teal-500)) { padding: 24px 18px !important; }
+}

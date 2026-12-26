@@ -1,5 +1,6 @@
 "use client";
 import Bilcon from "../../asset/Bilcon.svg";
+import AuthIllustration from "./AuthIllustration";
 import Image from "next/image";
 import { useState } from "react";
 import Link from "next/link";
@@ -100,7 +101,7 @@ const SignIn = ({ searchParams }: any) => {
         </div>
         <div className="auth-math-art" aria-hidden="true">
           <span className="auth-math-symbol auth-symbol-plus">＋</span><span className="auth-math-symbol auth-symbol-times">×</span><span className="auth-math-symbol auth-symbol-divide">÷</span>
-          <div className="auth-calculator-illustration"><div className="auth-calculator-screen" /><div className="auth-calculator-keys"><i/><i/><i/><i/><i/><i/><i/><i/><i/></div></div>
+          <AuthIllustration />
         </div>
       </section>
       {/* input login */}

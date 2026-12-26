@@ -76,7 +76,7 @@ export default function ProfilePage() {
   }
 
   return (
-    <div className="min-h-[calc(100vh-5rem)] w-full px-4 py-8 sm:px-6 lg:px-8">
+    <div className="profile-page min-h-[calc(100vh-5rem)] w-full px-4 py-8 sm:px-6 lg:px-8">
       <div className="mx-auto flex w-full max-w-7xl flex-col gap-6 lg:flex-row">
         {/* Profile */}
         <div className="p-6 w-full lg:max-w-sm min-h-[24rem] flex justify-start items-start bg-gradient-to-br from-blue-800 to-blue-950 text-white rounded-3xl shadow-xl">

@@ -11,7 +11,6 @@ import { useForm, Controller } from "react-hook-form";
 import { collection, getDocs, query, where } from "firebase/firestore";
 import { firestore } from "@/app/lib/firebase/init";
 import * as Icon from "react-icons/fa";
-import GHome from "../../asset/home.png";
 
 const SignIn = ({ searchParams }: any) => {
   const { push } = useRouter();
@@ -100,13 +99,14 @@ const SignIn = ({ searchParams }: any) => {
           <p>Kelola pembelajaran dengan lebih efektif dan efisien bersama Nextskripsi v2.</p>
         </div>
         <div className="auth-math-art" aria-hidden="true">
-          <span>＋</span><span>×</span><span>÷</span><span>−</span>
-          <div className="auth-illustration-frame"><Image src={GHome} alt="" width={350} /></div>
+          <span className="auth-math-symbol auth-symbol-plus">＋</span><span className="auth-math-symbol auth-symbol-times">×</span><span className="auth-math-symbol auth-symbol-divide">÷</span>
+          <div className="auth-calculator-illustration"><div className="auth-calculator-screen" /><div className="auth-calculator-keys"><i/><i/><i/><i/><i/><i/><i/><i/><i/></div></div>
         </div>
       </section>
       {/* input login */}
       <section className="auth-signin-form-panel">
         <div className="auth-signin-form-card">
+          <div className="auth-mobile-brand"><Image src={Bilcon} alt="Logo Nextskripsi" className="auth-mobile-brand-logo" /><span>BILANGAN BULAT</span></div>
           <form className="auth-form-stack" onSubmit={handleSubmit(onSubmit)}>
             <h2 className="auth-form-heading">Selamat Datang, Guru!<span>Masuk untuk mengelola pembelajaran</span></h2>
             <div className="text-sm font-medium text-gray-900 block mb-2 dark:text-gray-300">
@@ -142,7 +142,7 @@ const SignIn = ({ searchParams }: any) => {
             </div>
             <div className="text-sm font-medium text-gray-900 block mb-2 dark:text-gray-300">
               <label htmlFor="password">Password</label>
-              <div className="relative">
+              <div className="auth-password-field">
                 <Controller
                   name="password"
                   control={control}

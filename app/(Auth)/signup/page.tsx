@@ -112,8 +112,8 @@ const SignUp = () => {
   };
 
   return (
-    <div className="h-screen flex justify-center items-center text-black dark:text-white ">
-      <div className=" bg-white w-[60vh] h-fit shadow-md border border-gray-500 rounded-lg max-w-sm p-4 sm:p-6 lg:p-8 dark:bg-gray-800 dark:border-gray-700">
+    <main className="auth-register-shell text-black dark:text-white">
+      <section className="auth-register-card">
         <form className="flex flex-col gap-3" onSubmit={handleSubmit(onSubmit)}>
           <h2 className="dark:text-white text-center text-2xl font-bold leading-9 tracking-tight">
             <div className="w-10 h-5 m-1 flex justify-center items-center mx-auto ">
@@ -125,7 +125,7 @@ const SignUp = () => {
             </div>
             <span className="text-black dark:text-white">Registrasi Siswa</span>
             <br />
-            <span className="text-teal-500">BILANGAN BULAT</span>
+            <span className="text-blue-600">BILANGAN BULAT</span>
           </h2>
           <div className="text-sm font-medium text-gray-900 block dark:text-gray-300">
             <label htmlFor="fullname">Nama Lengkap</label>
@@ -245,8 +245,9 @@ const SignUp = () => {
               />
 
               <button
-                onClick={() => setShowPassword(!showPassword)} //setShowPassword)}
-                className="ml-2 p-2 w-fit h-fit flex justify-center items-center rounded-lg bg-gray-100 border-2 border-gray-500 text-center text-sm text-black font-mono cursor-pointer"
+                type="button"
+                onClick={() => setShowPassword(!showPassword)}
+                className="auth-password-toggle"
               >
                 {showPassword ? "hide" : "show"}
               </button>
@@ -282,7 +283,8 @@ const SignUp = () => {
               />
 
               <button
-                onClick={() => setShowConfirmPassword(!showConfirmPassword)} //setShowConfirmPassword)}
+                type="button"
+                onClick={() => setShowConfirmPassword(!showConfirmPassword)}
                 className="ml-2 p-2 w-fit h-fit flex justify-center items-center rounded-lg bg-gray-100 border-2 border-gray-500 text-center text-sm text-black font-mono cursor-pointer"
               >
                 {showConfirmPassword ? "hide" : "show"}
@@ -341,8 +343,8 @@ const SignUp = () => {
             </Link>
           </div>
         </form>
-      </div>
-    </div>
+      </section>
+    </main>
   );
 };
 

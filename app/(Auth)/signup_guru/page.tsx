@@ -91,31 +91,20 @@ const SignUp = () => {
   return (
     <main className="auth-register-shell text-black dark:text-white">
       <section className="auth-register-intro">
-        <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/15 ring-1 ring-white/20">
-          <Image src={Bilcon} alt="Logo Nextskripsi" className="h-10 w-auto" />
+        <div className="auth-brand-lockup">
+          <Image src={Bilcon} alt="Logo Nextskripsi" className="auth-brand-logo" />
+          <span>Nextskripsi v2</span>
         </div>
-        <div>
-          <p className="text-sm font-bold text-blue-100">Nextskripsi v2</p>
+        <div className="auth-intro-copy">
           <h1>Belajar Matematika <span>Lebih Mudah</span></h1>
-          <p className="mt-4 max-w-sm text-sm leading-7 text-blue-100">Bergabunglah sebagai guru untuk membantu proses pembelajaran yang lebih baik.</p>
+          <p>Bergabunglah sebagai guru untuk membantu proses pembelajaran yang lebih baik.</p>
         </div>
-        <div className="auth-register-art" aria-hidden="true"><span>＋</span><span>−</span><span>×</span><span>÷</span></div>
-        <p className="text-xs font-semibold text-blue-100/80">Platform Pembelajaran Matematika Interaktif untuk Siswa SMP</p>
+        <div className="auth-math-art" aria-hidden="true"><span>＋</span><span>×</span><span>÷</span><span>−</span><div className="auth-calculator-art">▦</div></div>
+        <p className="auth-intro-caption">Platform Pembelajaran Matematika Interaktif untuk Siswa SMP</p>
       </section>
       <section className="auth-register-card">
-        <form className="flex flex-col gap-3" onSubmit={handleSubmit(onSubmit)}>
-          <h2 className="dark:text-white text-center text-2xl font-bold leading-9 tracking-tight">
-            <div className="w-10 h-5 m-1 flex justify-center items-center mx-auto ">
-              <Image
-                src={Bilcon}
-                alt="Bilcon"
-                className="mx-auto h-10 w-auto"
-              />
-            </div>
-            <span className="text-black dark:text-white">Registrasi Guru</span>
-            <br />
-            <span className="text-blue-600">BILANGAN BULAT</span>
-          </h2>
+        <form className="auth-form-stack" onSubmit={handleSubmit(onSubmit)}>
+          <h2 className="auth-form-heading">Daftar Akun Guru<span>Buat akun untuk mengajar di Nextskripsi v2</span></h2>
           <div>
             <label
               htmlFor="fullname"
@@ -229,7 +218,7 @@ const SignUp = () => {
             >
               Password
             </label>
-            <div className="flex justify-between items-center">
+            <div className="auth-password-field">
               <Controller
                 name="password"
                 control={control}
@@ -242,7 +231,7 @@ const SignUp = () => {
                 }}
                 render={({ field }) => (
                   <Input
-                    className="flex-1"
+                    className="w-full pr-12"
                     crossOrigin={undefined}
                     placeholder="Password"
                     type={showPassword ? "text" : "password"}
@@ -256,7 +245,7 @@ const SignUp = () => {
               <button
                 type="button"
                 onClick={() => setShowPassword(!showPassword)}
-                className="auth-password-toggle"
+                aria-label={showPassword ? "Sembunyikan password" : "Tampilkan password"} aria-pressed={showPassword} aria-label={showConfirmPassword ? "Sembunyikan konfirmasi password" : "Tampilkan konfirmasi password"} aria-pressed={showConfirmPassword} className="auth-password-toggle"
               >
                 {showPassword ? <FaEye aria-hidden="true" /> : <FaEyeSlash aria-hidden="true" />}
               </button>
@@ -354,7 +343,7 @@ const SignUp = () => {
           >
             {isLoading ? "Loading..." : "Daftar"}
           </button>
-          <div className="text-center text-sm font-medium text-gray-500 dark:text-gray-300">
+          <div className="auth-form-footnote">
             Sudah punya akun?
             <Link
               href="/signin_guru"

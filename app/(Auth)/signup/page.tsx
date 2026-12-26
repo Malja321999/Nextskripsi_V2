@@ -2,6 +2,7 @@
 import Bilcon from "../../asset/Bilcon.svg";
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import { FaEye, FaEyeSlash } from "react-icons/fa";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Input } from "@material-tailwind/react";
@@ -113,6 +114,18 @@ const SignUp = () => {
 
   return (
     <main className="auth-register-shell text-black dark:text-white">
+      <section className="auth-register-intro">
+        <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/15 ring-1 ring-white/20">
+          <Image src={Bilcon} alt="Logo Nextskripsi" className="h-10 w-auto" />
+        </div>
+        <div>
+          <p className="text-sm font-bold text-blue-100">Nextskripsi v2</p>
+          <h1>Belajar Matematika <span>Lebih Mudah</span></h1>
+          <p className="mt-4 max-w-sm text-sm leading-7 text-blue-100">Tingkatkan pemahamanmu tentang Bilangan Bulat dengan cara yang interaktif dan menyenangkan.</p>
+        </div>
+        <div className="auth-register-art" aria-hidden="true"><span>＋</span><span>−</span><span>×</span><span>÷</span></div>
+        <p className="text-xs font-semibold text-blue-100/80">Platform Pembelajaran Matematika Interaktif untuk Siswa SMP</p>
+      </section>
       <section className="auth-register-card">
         <form className="flex flex-col gap-3" onSubmit={handleSubmit(onSubmit)}>
           <h2 className="dark:text-white text-center text-2xl font-bold leading-9 tracking-tight">
@@ -249,7 +262,7 @@ const SignUp = () => {
                 onClick={() => setShowPassword(!showPassword)}
                 className="auth-password-toggle"
               >
-                {showPassword ? "hide" : "show"}
+                {showPassword ? <FaEye aria-hidden="true" /> : <FaEyeSlash aria-hidden="true" />}
               </button>
             </div>
             {errors?.password?.message && (

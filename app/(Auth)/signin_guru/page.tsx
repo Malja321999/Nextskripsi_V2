@@ -91,7 +91,7 @@ const SignIn = ({ searchParams }: any) => {
       {/* pengenalan aplikasi */}
       <section className="auth-signin-intro">
         <div className="auth-brand-lockup">
-          <Image src={Bilcon} alt="Logo Nextskripsi" className="auth-brand-logo" />
+          <Icon.FaBookOpen className="auth-brand-logo auth-brand-book" aria-hidden="true" />
           <span>Nextskripsi v2</span>
         </div>
         <div className="auth-intro-copy">

@@ -62,7 +62,7 @@ export default function NavQuestions({
     !allQuestionsAnswered() && currentQuestion == questions.length - 1;
   return (
     <div className="flex flex-col gap-3 justify-center items-center">
-      <div className="flex flex-col gap-2 justify-center items-center w-full max-w-[20rem] h-fit bg-teal-500 rounded-md p-5 shadow-md">
+      <div className="flex flex-col gap-2 justify-center items-center w-[20rem] h-fit bg-teal-500 rounded-md p-5 shadow-md">
         <div className="font-bold text-black bg-sky-400 rounded-md border-4 text-center p-2 w-full">
           Waktu Pengerjaan
         </div>
@@ -97,13 +97,13 @@ export default function NavQuestions({
         <div className="font-bold text-left text-base w-full ml-7">
           <h1 className="text-3xl">Ket :</h1>
           <div className="flex flex-col gap-2">
-            <div className="flex justify-between w-full max-w-[14rem]">
+            <div className="flex justify-between w-[14rem]">
               <div className="w-20 text-normal border-4 rounded-md p-1 text-center text-black bg-white">
                 Putih
               </div>
               = Belum dijawab
             </div>
-            <div className="flex justify-between w-full max-w-[14rem]">
+            <div className="flex justify-between w-[14rem]">
               <div className="w-20 text-normal border-4 rounded-md p-1 text-center text-black bg-sky-300">
                 Biru
               </div>
@@ -116,7 +116,7 @@ export default function NavQuestions({
         {allQuestionsAnswered() ? (
           <div
             onClick={() => calculatePoints()}
-            className="text-2xl w-full max-w-[20rem] bg-sky-700 rounded-md shadow-md cursor-pointer text-center font-bold p-2 flex justify-center items-center"
+            className="text-2xl w-[20rem] bg-sky-700 rounded-md shadow-md cursor-pointer text-center font-bold p-2 flex justify-center items-center"
           >
             Submit Quiz
           </div>

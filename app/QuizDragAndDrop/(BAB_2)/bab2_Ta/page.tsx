@@ -172,7 +172,7 @@ const Page = () => {
                         {result === "true" && "Jawaban Anda benar!"}
                         {result === "false" && "Jawaban Anda salah!"}
                         {(result === "true" || result === "false") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Sifat-sifat diatas yang termasuk
                             sifat-sifat penjumlahan bilangan bulat adalah
                             Asosiatif, Tertutup, dan Komutatif.
@@ -209,7 +209,7 @@ const Page = () => {
                         {Soal2Benar === "benar" && "Jawaban Anda benar!"}
                         {Soal2Benar === "salah" && "Jawaban Anda salah!"}
                         {(Soal2Benar === "benar" || Soal2Benar === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Dalam soal ini karena yang ingin kita
                             cari adalah nilai y maka kita akan menggukan sifat
                             komutatif. Sehingga dapat kita tulis menjadi y = 30

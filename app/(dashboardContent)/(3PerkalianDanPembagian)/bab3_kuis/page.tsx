@@ -5,9 +5,9 @@ const BAb4_Kuis_Page = () => {
   const router = useRouter();
 
   return (
-    <div className="h-[calc(100dvh-7rem)] w-full mt-24 md:mx-2 mb-5 p-5 relative rounded-md text-3xl text-white flex justify-center items-center overflow-x-auto">
+    <div className="h-[40rem] w-[89.5rem] mt-[5rem] mx-2 mb-5 p-5 relative rounded-md left-[-90.9rem] text-3xl text-white flex justify-center items-center overflow-x-auto">
       <div className="bg-emerald-600 w-full h-full mx-auto rounded-md shadow-md text-justify">
-        <h1 className="text-center text-2xl md:text-5xl p-5 px-10 font-bold">KUIS BAB 3</h1>
+        <h1 className="text-center text-5xl p-5 px-10 font-bold">KUIS BAB 3</h1>
         {/* garis green */}
         <div className="bg-[#146b43] w-full h-[0.5px]" />
         {/* List */}
@@ -34,7 +34,7 @@ const BAb4_Kuis_Page = () => {
         <div className="flex justify-center items-center">
           <button
             onClick={() => router.replace("/pagekuis/bab3_kuis")}
-            className="mt-3 bg-yellow-300 hover:bg-yellow-200 rounded-md w-full max-w-[20rem] p-5 text-2xl font-bold text-black"
+            className="mt-3 bg-yellow-300 hover:bg-yellow-200 rounded-md w-[20rem] p-5 text-2xl font-bold text-black"
           >
             Mulai Kuis
           </button>

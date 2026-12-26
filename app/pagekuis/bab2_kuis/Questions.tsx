@@ -155,18 +155,18 @@ const Questions = () => {
   console.log(points);
 
   return (
-    <div className="flex justify-center items-center min-h-dvh w-full">
+    <div className="flex justify-center items-center h-screen w-screen">
       {currentQuestion < TotalQuestion ? (
         <div>
           {!allQuestionsAnswered() && index === TotalQuestion - 1 ? (
-            <div className="mb-2 text-2xl md:text-5xl w-full bg-rose-500 rounded-md shadow-md cursor-pointer text-center font-bold p-2 flex justify-center items-center text-white">
+            <div className="mb-2 text-5xl w-full bg-rose-500 rounded-md shadow-md cursor-pointer text-center font-bold p-2 flex justify-center items-center text-white">
               Belum Semua Soal Terjawab
             </div>
           ) : (
             <div></div>
           )}
-          <div className="flex flex-col lg:flex-row gap-3 justify-between items-center w-full max-w-[82rem] px-2">
-            <div className="bg-teal-500 w-full max-w-[60rem] h-fit  rounded-md p-5 shadow-md text-2xl md:text-5xl flex flex-col justify-center items-center">
+          <div className="flex justify-between items-center w-[82rem]">
+            <div className="bg-teal-500 w-[60rem] h-fit  rounded-md p-5 shadow-md text-5xl flex flex-col justify-center items-center">
               <h1 className="font-bold bg-sky-700 rounded-md border-4 border-white  text-center p-5 w-full">
                 Soal {index + 1}
               </h1>

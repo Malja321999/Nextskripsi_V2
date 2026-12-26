@@ -1,5 +1,5 @@
 "use client";
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useMemo, useState } from "react";
 import {
   MdOutlineKeyboardDoubleArrowLeft,
   MdOutlineKeyboardDoubleArrowRight,
@@ -34,11 +34,6 @@ const menuItems = [
 const Sidebar = () => {
   const [toggleCollapse, setToggleCollapse] = useState(false);
   const [isCollapsible, setIsCollapsible] = useState(false);
-  useEffect(() => {
-    if (window.innerWidth < 768) {
-      setToggleCollapse(true);
-    }
-  }, []);
   const pathname = usePathname();
 
   const activeMenu = useMemo(
@@ -57,8 +52,8 @@ const Sidebar = () => {
   return (
     <div>
       <div
-        className={`text-white dark:text-black mt-20 h-[calc(100dvh-5rem)] overflow-y-auto shrink-0 px-2 md:px-4 pt-8 pb-4 bg-teal-800 dark:bg-light flex justify-between flex-col ${
-          !toggleCollapse ? "w-64 md:w-80" : "w-16 md:w-20"
+        className={`text-white dark:text-black mt-20 h-screen px-4 pt-8 pb-4 bg-teal-800 dark:bg-light flex justify-between flex-col ${
+          !toggleCollapse ? "w-80" : "w-20"
         }`}
         onMouseEnter={onMouseOver}
         onMouseLeave={onMouseOver}

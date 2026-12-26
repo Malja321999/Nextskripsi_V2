@@ -212,7 +212,7 @@ const Page = () => {
                         {jawabanbenar === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar === "benar" ||
                           jawabanbenar === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Selatan ke arah bawah dari titik A yang
                             berada di pusat mata angin. Arah selatan menjadi
                             bernilai negatif terhadap titik A. 10 km di sebelah
@@ -299,7 +299,7 @@ const Page = () => {
                         {jawabanbenar2 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar2 === "benar" ||
                           jawabanbenar2 === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Berdasarkan pernyataan di atas, tanda
                             (-) negatif dinyatakan sebagai kerugian sehingga
                             tanga (+) dinyatakan sebagai keuntungan. Jadi, +300
@@ -391,7 +391,7 @@ const Page = () => {
                         {jawabanbenar3 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar3 === "benar" ||
                           jawabanbenar3 === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Dari pilihan jawaban diatas didapatakan
                             bahwa yang merupakan kelompok Bilangan Bulat yang
                             tepat adalah <br /> Positif : 3 ; 14 ; 50 ; <br />{" "}
@@ -480,7 +480,7 @@ const Page = () => {
                         {jawabanbenar4 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar4 === "benar" ||
                           jawabanbenar4 === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Di papan pengumuman lomba lari,
                             kecepatan angin buritan adalah +. Angin haluan
                             dinyatakan dengan tanda -. Pada hal ini, perlu untuk
@@ -575,7 +575,7 @@ const Page = () => {
                         {jawabanbenar5 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar5 === "benar" ||
                           jawabanbenar5 === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Di soal ini suhu 6°C lebih tinggi
                             dibandingkan suhu tertinggi kemarin kemarin
                             dinyatakan sebagai +6°C. Maka 8°C lebih rendah

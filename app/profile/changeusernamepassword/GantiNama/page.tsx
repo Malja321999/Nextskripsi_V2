@@ -137,8 +137,8 @@ const GantiNama = () => {
       <div className="flex justify-left items-center">
         <div
           className={`${
-            Collapse ? "w-full max-w-[15rem]" : "w-[5rem]"
-          } transition-all duration-300 transform shadow-lg peer-checked:translate-x-0 bg-indigo-600 p-5 rounded-md min-h-dvh flex justify-left items-start mt-[4.5rem]
+            Collapse ? "w-[15rem]" : "w-[5rem]"
+          } transition-all duration-300 transform shadow-lg peer-checked:translate-x-0 bg-indigo-600 p-5 rounded-md h-screen flex justify-left items-start mt-[4.5rem]
           `}
         >
           <div>
@@ -199,7 +199,7 @@ const GantiNama = () => {
         {snapshotFirestore.map((data) => (
           <div
             key={data.id}
-            className="text-black mx-2 md:mx-40 flex flex-col justify-center items-center gap-2 bg-teal-500 p-5 rounded-md w-fit text-2xl md:text-5xl"
+            className="text-black mx-40 flex flex-col justify-center items-center gap-2 bg-teal-500 p-5 rounded-md w-fit text-5xl"
           >
             <div>Nama pengguna : </div>
             <div className="font-bold">{data.fullname}</div>

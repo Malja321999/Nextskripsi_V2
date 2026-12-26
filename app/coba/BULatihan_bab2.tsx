@@ -99,7 +99,7 @@ const Page = () => {
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
       <div className="p-4 bg-white shadow rounded">
-        <div className="p-5 gap-5 flex flex-row bg-indigo-200 text-2xl md:text-5xl">
+        <div className="p-5 gap-5 flex flex-row bg-indigo-200 text-5xl">
           <div className="flex flex-col gap-2 justify-items-center text-center">
             <div className="bg-red-500 p-5 rounded-md">3 + (-2)</div>
             <div className="bg-green-500 p-5 rounded-md">-14 + 5</div>

@@ -47,8 +47,8 @@ const Timer = () => {
 
 export default function App() {
   return (
-    <div className="w-screen min-h-dvh flex justify-center items-center">
-      <div className="text-4xl md:text-9xl w-full max-w-[50rem] h-[30rem] bg-white text-blue-500 flex justify-center items-center rounded-md p-4">
+    <div className="w-screen h-screen flex justify-center items-center">
+      <div className="text-9xl w-[50rem] h-[30rem] bg-white text-blue-500 flex justify-center items-center rounded-md p-4">
         <Timer />
       </div>
     </div>

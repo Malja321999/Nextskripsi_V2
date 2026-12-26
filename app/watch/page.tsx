@@ -6,13 +6,13 @@ const Watch = () => {
   return (
     <>
       <NavBar />
-      <div className="my-40 mx-auto h-96 w-96 max-w-full flex justify-center items-center">
+      <div className="my-40 mx-auto h-96 w-96 flex justify-center items-center">
         <ul>
           <li>
             <h1 className="text-3xl font-bold bg-teal-600 mt-24 text-center rounded-md p-2 shadow-2xl">
               Bilangan Bulat
             </h1>
-            <div className="bg-indigo-500 md:w-[485px] w-full max-w-[350px] h-auto p-5 shadow-2xl my-3 rounded-lg">
+            <div className="bg-indigo-500 md:w-[485px] w-[350px] h-auto p-5 shadow-2xl my-3 rounded-lg">
               <div className="flex items-center justify-center">
                 <iframe
                   width="560"
@@ -34,7 +34,7 @@ const Watch = () => {
                 media pelajaran ini.
               </p>
               <Link href={"/login"}>
-                <button className="font-bold cursor-pointer bg-teal-500 rounded-lg p-1 shadow-inner md:w-96 w-80 max-w-full md:mx-8 mx-auto flex items-center justify-center">
+                <button className="font-bold cursor-pointer bg-teal-500 rounded-lg p-1 shadow-inner md:w-96 w-80 md:mx-8 mx-auto flex items-center justify-center">
                   Let's go to try
                 </button>
               </Link>

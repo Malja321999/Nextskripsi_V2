@@ -9,7 +9,7 @@ const Pra_Tujuan = ({ s,t }: any) => {
   return (
     <div>
       <div
-        className={`bg-gray-900 w-full max-w-[23rem] p-2 mt-2 rounded-md cursor-pointer ${
+        className={`bg-gray-900 w-[23rem] p-2 mt-2 rounded-md cursor-pointer ${
           Collapse ? "h-[6rem]" : "h-14"
         } duration-300 relative`}
         onClick={() => SetCollapse(!Collapse)}
@@ -26,7 +26,7 @@ const Pra_Tujuan = ({ s,t }: any) => {
         </div>
 
         <div
-          className={`w-full max-w-[22rem] p-2 bg-gray-800 rounded-md text-base ${
+          className={`w-[22rem] p-2 bg-gray-800 rounded-md text-base ${
             !Collapse && "scale-0"
           } `}
         >
@@ -34,7 +34,7 @@ const Pra_Tujuan = ({ s,t }: any) => {
         </div>
       </div>
       <div
-        className={`bg-gray-900 w-full max-w-[23rem] p-2 mt-2 rounded-md cursor-pointer ${
+        className={`bg-gray-900 w-[23rem] p-2 mt-2 rounded-md cursor-pointer ${
           Collapse2 ? "h-[6rem]" : "h-14"
         } duration-300 relative`}
         onClick={() => SetCollapse2(!Collapse2)}
@@ -51,7 +51,7 @@ const Pra_Tujuan = ({ s,t }: any) => {
         </div>
 
         <div
-          className={`w-full max-w-[22rem] p-2 bg-gray-800 rounded-md text-base ${
+          className={`w-[22rem] p-2 bg-gray-800 rounded-md text-base ${
             !Collapse2 && "scale-0"
           } `}
         >

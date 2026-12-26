@@ -88,19 +88,19 @@ const SignIn = ({ searchParams }: any) => {
   };
 
   return (
-    <div className="bg-teal-500 w-[calc(100%-1.5rem)] max-w-5xl min-h-[35rem] my-4 lg:mt-[5rem] rounded-md p-3 flex flex-col-reverse lg:flex-row gap-4 items-center justify-center text-white mx-auto">
+    <div className="bg-teal-500 h-[35rem] w-[60rem] mt-[5rem] rounded-md p-2 flex flex-row gap-5 items-center justify-center text-white mx-auto">
       {/* pengenalan aplikasi */}
-      <div className="bg-blue-700 h-fit p-6 rounded-md flex flex-col gap-2 justify-center items-center w-full max-w-sm lg:max-w-none lg:w-1/2">
+      <div className="bg-blue-700 h-fit p-6 rounded-md flex flex-col gap-2 justify-center items-center w-1/2">
         <div className="text-white">
-          <h1 className="bg-white p-2 rounded-md text-teal-500 flex justify-start text-left text-2xl font-bold w-full">
+          <h1 className="bg-white p-2 rounded-md text-teal-500 flex justify-start text-left text-2xl font-bold md:w-[412px] w-auto">
             BILANGAN BULAT KELAS VII SMP
           </h1>
-          <p className="font-medium flex text-justify w-full my-2">
+          <p className="font-medium flex text-justify md:w-[400px] w-[380px] my-2">
             Pembelajaran online untuk Kelas VII SMP. Media pembelajaran yang
             membuat proses belajar menjadi menyenangkan dan menarik bagi siswa
             dalam mempelajari Bilangan Bulat.
           </p>
-          <ul className="flex justify-start items-center flex-wrap gap-2 w-full">
+          <ul className="flex justify-start items-center gap-2 w-[420px]">
             <li className="flex justify-start items-center">
               <Icon.FaCheckCircle />
               Daring
@@ -120,15 +120,15 @@ const SignIn = ({ searchParams }: any) => {
           </ul>
         </div>
         {/* Image Home */}
-        <div className="lg:flex hidden w-full max-w-[32rem] rounded-3xl mx-7">
+        <div className="md:flex hidden w-[32rem] rounded-3xl mx-7">
           <div className="mx-auto">
             <Image src={GHome} alt="gambar home" width={350} />
           </div>
         </div>
       </div>
       {/* input login */}
-      <div className="w-full lg:w-auto flex justify-center items-center flex-col">
-        <div className="bg-white w-full shadow-md border border-gray-500 rounded-lg max-w-sm p-4 sm:p-6 lg:p-8 dark:bg-gray-800 dark:border-gray-700">
+      <div className="h-screen w-auto flex justify-center items-center flex-col">
+        <div className="bg-white w-[60vh] shadow-md border border-gray-500 rounded-lg max-w-sm p-4 sm:p-6 lg:p-8 dark:bg-gray-800 dark:border-gray-700">
           <form className="space-y-6" onSubmit={handleSubmit(onSubmit)}>
             <h2 className="dark:text-white mb-5 text-center text-2xl font-bold leading-9 tracking-tight">
               <div className="w-10 h-10 flex justify-center items-center mx-auto ">

@@ -218,7 +218,7 @@ const Page = () => {
                         {jawabanbenar === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar === "benar" ||
                           jawabanbenar === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Dapat kita lihat pada garis bilangan
                             bilangan bulat 1 memang tidak diperlihatkan, tetapi
                             dengan bantuan semua angka lainnya yang terlihat dan
@@ -307,7 +307,7 @@ const Page = () => {
                         {jawabanbenar2 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar2 === "benar" ||
                           jawabanbenar2 === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Berdasarkan garis bilangan pada no.1
                             dapat kita simpulkan sama seperti pada titik D,
                             dimana kita dapat melihat semua angka yang terlihat
@@ -397,7 +397,7 @@ const Page = () => {
                         {jawabanbenar3 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar3 === "benar" ||
                           jawabanbenar3 === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Pada bilangan bulat Bilangan Positif
                             nilai yang lebih tinggi daripada bilangan Negatif,
                             dan bilangan positif memiliki nilai semakin tinggi
@@ -489,7 +489,7 @@ const Page = () => {
                         {jawabanbenar4 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar4 === "benar" ||
                           jawabanbenar4 === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Jarak antara bilangan bulat dan titik 0
                             disebut Nilai Mutlak, di soal ini kita membandingkan
                             manakah bilangan bulat manakah yang memiliki nilai
@@ -580,7 +580,7 @@ const Page = () => {
                         {jawabanbenar5 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar5 === "benar" ||
                           jawabanbenar5 === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Sama seperti pada soal no.4 kita dapat
                             mengetahui nilai mutlak dari sesuatu bilangan bulat
                             dengan melihat jarak antara bilangan bulat tersebut

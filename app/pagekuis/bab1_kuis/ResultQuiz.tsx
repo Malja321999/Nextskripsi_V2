@@ -16,8 +16,8 @@ const ResultQuiz = ({
     window.location.reload();
   }
   return (
-    <div className="flex justify-center items-center min-h-dvh w-full -ml-[7rem]">
-      <div className="w-full mx-2 md:mx-20 bg-teal-500 rounded-md p-2 shadow-md text-4xl m-5">
+    <div className="flex justify-center items-center h-screen w-screen -ml-[7rem]">
+      <div className="w-screen mx-20 bg-teal-500 rounded-md p-2 shadow-md text-4xl m-5">
         <h1 className="font-bold bg-sky-700 rounded-md border-4 border-white  text-center p-5 w-full mb-5">
           Kuis Selesai!
         </h1>
@@ -30,7 +30,7 @@ const ResultQuiz = ({
                   <h1 className="text-lg w-fit p-5 bg-teal-500 text-center rounded-md shadow-md border-4 border-indigo-200">
                     Selamat Kamu Lulus Kuis Bab 1!
                   </h1>
-                  <h2 className="text-base w-full max-w-[80rem] font-bold p-5 bg-sky-500 text-center rounded-md shadow-md border-4 border-indigo-200">
+                  <h2 className="text-base w-[80rem] font-bold p-5 bg-sky-500 text-center rounded-md shadow-md border-4 border-indigo-200">
                     "Selamat! Usaha keras dan dedikasimu telah membuahkan hasil
                     yang luar biasa. Kegigihanmu dalam mempelajari materi telah
                     terbayar dengan keberhasilan ini. Teruslah bersemangat dan
@@ -43,7 +43,7 @@ const ResultQuiz = ({
                   <h1 className="text-lg w-fit p-5 bg-rose-500 text-center rounded-md shadow-md border-4 border-indigo-200">
                     Kamu Belum Lulus Kuis Bab 1
                   </h1>
-                  <h2 className="text-base w-full max-w-[80rem] font-bold p-5 bg-sky-500 text-center rounded-md shadow-md border-4 border-indigo-200">
+                  <h2 className="text-base w-[80rem] font-bold p-5 bg-sky-500 text-center rounded-md shadow-md border-4 border-indigo-200">
                     "Kamu mungkin belum lulus kali ini, tapi jangan menyerah!
                     Ingatlah bahwa kegagalan adalah awal dari kesuksesan. Ayo
                     pelajari kembali materi sebelumnya dengan tekun, agar kamu
@@ -79,7 +79,7 @@ const ResultQuiz = ({
           <div className="mt-5 w-full flex flex-row gap-[10rem] justify-center items-center">
             <div>
               <Link href={"/bab1_1"}>
-                <button className="mx-auto bg-yellow-400 hover:bg-yellow-300 rounded-md w-full max-w-[20rem] p-5 text2-xl font-bold text-2xl text-black">
+                <button className="mx-auto bg-yellow-400 hover:bg-yellow-300 rounded-md w-[20rem] p-5 text2-xl font-bold text-2xl text-black">
                   Kembali Ke Bab 1
                 </button>
               </Link>
@@ -87,7 +87,7 @@ const ResultQuiz = ({
             {Pass ? (
               <div>
                 <Link href={"/bab2"}>
-                  <button className="mx-auto bg-yellow-400 hover:bg-yellow-300 rounded-md w-full max-w-[20rem] p-5 text2-xl font-bold text-2xl text-black">
+                  <button className="mx-auto bg-yellow-400 hover:bg-yellow-300 rounded-md w-[20rem] p-5 text2-xl font-bold text-2xl text-black">
                     Lanjutkan Ke Bab 2
                   </button>
                 </Link>
@@ -96,7 +96,7 @@ const ResultQuiz = ({
               <div>
                 <button
                   onClick={() => ResetQuiz()}
-                  className="mx-auto bg-yellow-400 hover:bg-yellow-300 rounded-md w-full max-w-[20rem] p-5 text-2xl font-bold text-black"
+                  className="mx-auto bg-yellow-400 hover:bg-yellow-300 rounded-md w-[20rem] p-5 text-2xl font-bold text-black"
                 >
                   Ulang Kuis
                 </button>

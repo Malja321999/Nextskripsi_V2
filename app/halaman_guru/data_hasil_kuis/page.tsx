@@ -30,7 +30,7 @@ const Page = () => {
       <div className="flex justify-left items-center">
         <div
           className={`${
-            Collapse ? "w-full max-w-[15rem]" : "w-[5rem]"
+            Collapse ? "w-[15rem]" : "w-[5rem]"
           } transition-all duration-300 transform shadow-lg peer-checked:translate-x-0 bg-indigo-600 p-5 rounded-md h-screen flex justify-left items-start mt-[4.5rem]
           `}
         >
@@ -117,7 +117,7 @@ const Page = () => {
         </div>
       </div>
       {/* Content Menu */}
-      <div className="text-black mt-[6.5rem] flex justify-center items-start bg-gradient-to-r from-purple-500 to-pink-500 shadow-md w-full min-w-0 h-[calc(100dvh-7.5rem)] overflow-auto p-2 md:p-5 rounded-md">
+      <div className="text-black mt-[6.5rem] flex justify-center items-start bg-gradient-to-r from-purple-500 to-pink-500 shadow-md w-[88rem] h-[38.5rem] p-5 rounded-md">
         {/* Data Hasil Kuis */}
         <div>
           <div className="flex flex-col justify-center items-center">

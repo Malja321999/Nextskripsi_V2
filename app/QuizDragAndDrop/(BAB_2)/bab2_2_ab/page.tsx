@@ -209,7 +209,7 @@ const Page = () => {
                         {jawabanbenar === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar === "benar" ||
                           jawabanbenar === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Di soal kita dapat mengetehui nilai m =
                             -3 dan n = -4, maka nilai dari m - n = -3 - (-4) =
                             1.
@@ -296,7 +296,7 @@ const Page = () => {
                         {jawabanbenar2 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar2 === "benar" ||
                           jawabanbenar2 === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Dalam soal di katakan bahawa suhu di
                             gunung adalah -5 derajat celcius kemudian terjadi
                             kenaikkan suhu 12 derajat celcius. Terjadinya
@@ -384,7 +384,7 @@ const Page = () => {
                         {jawabanbenar3 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar3 === "benar" ||
                           jawabanbenar3 === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Untuk mengetahui nilai y kita dapat
                             membalik proses operesi bilangan yaitu 30 - (-12) -
                             (-26) = 68.
@@ -472,7 +472,7 @@ const Page = () => {
                         {jawabanbenar4 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar4 === "benar" ||
                           jawabanbenar4 === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Dari tersebut kita dapat menyimpulkan
                             bahwa terjadi operasi tambah dari proses beli dan
                             kurang dari proses jual, dengan demikian hasilnya
@@ -560,7 +560,7 @@ const Page = () => {
                         {jawabanbenar5 === "salah" && "Jawaban Anda salah!"}
                         {(jawabanbenar5 === "benar" ||
                           jawabanbenar5 === "salah") && (
-                          <div className="text-xs w-full max-w-[50rem]">
+                          <div className="text-xs w-[50rem]">
                             Penjelasan : Dalam soal kita dintanya berapa selisih
                             antara suhu ruangan biasa dan pendingin, selisih
                             adalah proses operasi dimana angka yang lebih besar

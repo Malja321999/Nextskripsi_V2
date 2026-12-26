@@ -34,6 +34,10 @@
     align-items: center;
 }
 
+.hidden {
+    display: none;
+}
+
 * {
     scrollbar-width: thin;
     scrollbar-color: #4f46e5 #ffffff;
@@ -112,5 +116,5 @@
 }
 
 body {
-    overflow-x: hidden;
+    overflow: hidden;
 }

@@ -144,10 +144,10 @@ export default function Quiz() {
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
       <div className="p-4 bg-indigo-300 shadow rounded flex flex-col gap-2">
-        <div className="bg-yellow-500 p-4 rounded-md text-black font-bold text-2xl md:text-5xl w-fit">
+        <div className="bg-yellow-500 p-4 rounded-md text-black font-bold text-5xl w-fit">
           Contoh :
         </div>
-        <table className="text-center w-full max-w-[80rem] h-[5rem] text-black text-base">
+        <table className="text-center w-[80rem] h-[5rem] text-black text-base">
           <thead>
             <tr className="p-5 rounded-md bg-teal-400 h-fit font-black justify-center items-center">
               <th className="border border-slate-600 text-center p-3 px-5">
@@ -186,7 +186,7 @@ export default function Quiz() {
             </tr>
           </tbody>
         </table>
-        <table className="mt-5 w-full max-w-[80rem] h-[5rem] text-black text-base">
+        <table className="mt-5 w-[80rem] h-[5rem] text-black text-base">
           <thead>
             <tr className="p-5 rounded-md bg-teal-400 h-fit font-black justify-center items-center">
               <th className="border border-slate-600 text-center p-3 px-5">

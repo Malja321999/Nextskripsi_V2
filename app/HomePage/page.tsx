@@ -9,7 +9,7 @@ import { FaArrowRight, FaBookOpen, FaClipboardCheck, FaGraduationCap, FaChartLin
 import { GiTeacher } from "react-icons/gi";
 
 const Home = () => {
-  const { data: session } = useSession();
+  const { data: session }: { data: any; status: string } = useSession();
   const name = session?.user?.fullname || session?.user?.name || "Siswa";
   const isTeacher = session?.user?.role === "admin";
 

@@ -12,16 +12,16 @@ const QuizCard = ({
   TotalQuestion,
 }: any) => {
   return (
-    <div>
+    <div className="w-full min-w-0">
       <div key={index}>
-        <h3 className="mb-5 text-2xl">
+        <h3 className="mb-5 text-base font-bold leading-7 text-[#17366f] sm:text-lg">
           {questions[index].question}{" "}
           {questions[index].g && (
-            <span className="w-fit ml-5 p-2 border-2 border-blue-500 bg-white font-bold flex justify-center items-center text-center">
+            <span className="my-3 w-full rounded-xl border border-blue-200 bg-white p-3 font-bold text-center">
               <Image
                 width={800}
                 height={300}
-                className="w-100"
+                className="h-auto max-w-full"
                 src={"/g6.png"}
                 alt="g6"
               />
@@ -29,9 +29,9 @@ const QuizCard = ({
           )}
         </h3>
         {questions[index].options.map((option: string, optionIndex: number) => (
-          <div key={optionIndex} className="px-5 mt-2 w-fit text-2xl">
+          <div key={optionIndex} className="mt-2 flex w-full items-center gap-3 rounded-xl border border-blue-100 bg-white px-4 py-3 text-sm text-[#244477] transition hover:border-blue-300 hover:bg-blue-50 sm:text-base">
             <input
-              className="mr-2 h-6 w-6"
+              className="h-5 w-5 shrink-0 accent-blue-700"
               type="radio"
               id={`${index}-${optionIndex}`}
               name={`input-${optionIndex}`}
@@ -41,20 +41,20 @@ const QuizCard = ({
                 handleAnswerChange({ index, selectedOption: option })
               }
             />
-            <label htmlFor={`${index}-${optionIndex}`}>{option}</label>
+            <label className="min-w-0 flex-1 cursor-pointer leading-6" htmlFor={`${index}-${optionIndex}`}>{option}</label>
           </div>
         ))}
       </div>
 
       {/* Next button */}
-      <div className="flex justify-between mt-5 text-base w-full gap-20 text-white font-bold">
+      <div className="mt-6 flex w-full items-center justify-between gap-3 text-sm font-bold text-white">
         {index > 0 ? (
           <button
             onClick={() => UbahcurrentQuestionsPrev()}
-            className="bg-sky-700 rounded-md shadow-md cursor-pointer text-center font-bold w-fit p-2 flex justify-center items-center"
+            className="inline-flex min-h-11 items-center justify-center gap-1 rounded-full bg-blue-700 px-5 py-2 text-sm font-bold text-white shadow-sm transition hover:bg-blue-800"
           >
             <span className="-left-1 relative">
-              <MdNavigateBefore size={40} />
+              <><MdNavigateBefore size={20} /> Sebelumnya</>
             </span>
           </button>
         ) : (
@@ -67,7 +67,7 @@ const QuizCard = ({
             className="bg-sky-700 rounded-md shadow-md cursor-pointer text-center font-bold w-fit p-2 flex justify-center items-center"
           >
             <div className=" relative">
-              <MdNavigateNext size={40} />
+              <>Selanjutnya <MdNavigateNext size={20} /></>
             </div>
           </button>
         ) : (
